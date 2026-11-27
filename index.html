@@ -21,6 +21,9 @@
       --arrow-accent: #2563eb;
       --arrow-soft: #eaf1ff;
       --arrow-text: #1d4ed8;
+      --chess-accent: #1e3a5f;
+      --chess-soft: #e8eef6;
+      --chess-text: #1e3a5f;
     }
     * { box-sizing: border-box; }
     body {
@@ -103,6 +106,7 @@
     .tag-apple { background: var(--apple-soft); color: var(--apple-text); }
     .tag-omok { background: var(--omok-soft); color: var(--omok-text); }
     .tag-arrow { background: var(--arrow-soft); color: var(--arrow-text); }
+    .tag-chess { background: var(--chess-soft); color: var(--chess-text); }
     .app-card h2 {
       margin: 0 0 8px;
       font-size: 20px;
@@ -132,6 +136,7 @@
     .btn-apple { background: var(--apple-accent); color: #ffffff; }
     .btn-omok { background: var(--omok-accent); color: #ffffff; }
     .btn-arrow { background: var(--arrow-accent); color: #ffffff; }
+    .btn-chess { background: var(--chess-accent); color: #ffffff; }
     .btn-ghost {
       background: #f3f5f9;
       color: var(--text);
@@ -234,6 +239,22 @@
           <a class="btn btn-arrow" href="./arrow-out/support.html" data-lang="en">App Support (FAQ)</a>
           <a class="btn btn-ghost" href="./arrow-out/privacy_policy.html" data-lang="ko">개인정보 처리방침</a>
           <a class="btn btn-ghost" href="./arrow-out/privacy_policy.html" data-lang="en">Privacy Policy</a>
+        </div>
+      </section>
+
+      <section class="app-card">
+        <div>
+          <span class="app-tag tag-chess">Board · Offline</span>
+          <h2 data-lang="ko">체스 - 오프라인 AI &amp; 2인 대전</h2>
+          <h2 data-lang="en">Chess - Offline AI &amp; 2P</h2>
+          <p data-lang="ko">4단계 AI 대전, FIDE 정식 규칙, 체스 시계, 기보 복기 및 같은 Wi-Fi/핫스팟 근거리 2인 대전을 지원하는 오프라인 체스 앱입니다.</p>
+          <p data-lang="en">100% offline Chess with 4 AI tiers, full FIDE rules, chess clocks, game replay, and local Wi-Fi/Hotspot Nearby 2P multiplayer.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-chess" href="./chess/support.html" data-lang="ko">고객 지원 (FAQ)</a>
+          <a class="btn btn-chess" href="./chess/support.html" data-lang="en">App Support (FAQ)</a>
+          <a class="btn btn-ghost" href="./chess/privacy_policy.html" data-lang="ko">개인정보 처리방침</a>
+          <a class="btn btn-ghost" href="./chess/privacy_policy.html" data-lang="en">Privacy Policy</a>
         </div>
       </section>
     </main>
