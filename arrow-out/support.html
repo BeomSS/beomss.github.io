@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arrow Out: Shape Puzzle — 고객 지원 | Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fc;
+      --card: #ffffff;
+      --text: #182032;
+      --muted: #5a657d;
+      --accent: #2563eb;
+      --border: rgba(24, 32, 50, 0.1);
+      --soft: #eef3ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e121b;
+        --card: #171d2b;
+        --text: #eef2fa;
+        --muted: #98a3b8;
+        --accent: #60a5fa;
+        --border: rgba(255, 255, 255, 0.1);
+        --soft: rgba(96, 165, 250, 0.12);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .back-nav {
+      margin-bottom: 12px;
+      font-size: 13.5px;
+    }
+    .back-nav a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .back-nav a:hover { text-decoration: underline; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    h1 { margin: 0 0 4px; font-size: 26px; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 14px; margin: 0; }
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--soft);
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 6px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    h2 {
+      margin-top: 26px;
+      margin-bottom: 10px;
+      font-size: 18px;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+    }
+    .faq-q {
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+    .faq-a {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+    .contact-box {
+      background: var(--soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      font-size: 15px;
+    }
+    a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="ko"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="back-nav">
+      <a href="../index.html" data-lang="ko">&larr; 전체 게임 (Beom Games)</a>
+      <a href="../index.html" data-lang="en">&larr; All Games (Beom Games)</a>
+    </nav>
+    <main class="card">
+      <div class="top-bar">
+        <div>
+          <h1 data-lang="ko">Arrow Out: Shape Puzzle 고객 지원</h1>
+          <h1 data-lang="en">Arrow Out: Shape Puzzle Support</h1>
+          <p class="meta" data-lang="ko">문제가 발생하거나 개선 의견이 있으시면 언제든 연락해 주세요.</p>
+          <p class="meta" data-lang="en">Need help or have feedback? We'd love to hear from you.</p>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button id="btn-ko" class="lang-btn active" onclick="setLang('ko')">한국어</button>
+          <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+        </div>
+      </div>
+
+      <div data-lang="ko">
+        <h2>자주 묻는 질문 (FAQ)</h2>
+        <div class="faq-item">
+          <div class="faq-q">Q. 화살표가 움직이지 않고 빨간색으로 변해요.</div>
+          <p class="faq-a">앞 경로에 다른 화살표가 가로막고 있을 때 발생합니다. 빨간색 표시는 해당 화살표가 탈출할 때까지 유지되므로, 먼저 막고 있는 화살표를 비워 주세요.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. 큰 보드에서 화살표를 확대해서 보고 싶어요.</div>
+          <p class="faq-a">두 손가락으로 핀치 줌하거나 드래그해 보드를 자유롭게 이동할 수 있으며, 하단의 <strong>화면맞춤</strong> 버튼으로 전체 보드로 즉시 돌아올 수 있습니다.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. 앱을 닫으면 진행 중인 스테이지가 사라지나요?</div>
+          <p class="faq-a">아니요. 진행 상태는 기기에 자동 저장되어 앱을 다시 열면 멈춘 위치부터 바로 이어서 플레이할 수 있습니다.</p>
+        </div>
+
+        <h2>문의하기</h2>
+        <div class="contact-box">
+          버그 제보 및 문의: <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a>
+        </div>
+
+        <div class="footer">
+          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <a href="./privacy_policy.html">개인정보 처리방침 보기</a>
+        </div>
+      </div>
+
+      <div data-lang="en">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-item">
+          <div class="faq-q">Q. Why did an arrow turn red?</div>
+          <p class="faq-a">An arrow turns red when its escape path is blocked by another arrow. It stays highlighted until you clear the path and free it.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. How do I navigate large boards?</div>
+          <p class="faq-a">Pinch with two fingers to zoom in/out and drag to pan smoothly. Tap <strong>Fit</strong> on the bottom bar to recenter the entire board at any time.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. Is my progress saved automatically?</div>
+          <p class="faq-a">Yes. Your level and current board state are saved locally on your device so you can resume right where you left off.</p>
+        </div>
+
+        <h2>Contact Us</h2>
+        <div class="contact-box">
+          Email: <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a>
+        </div>
+
+        <div class="footer">
+          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <a href="./privacy_policy.html">View Privacy Policy</a>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('en', lang === 'en');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    if (navigator.language && !navigator.language.toLowerCase().startsWith('ko')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>

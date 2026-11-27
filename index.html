@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beom Games — App Support &amp; Privacy Hub</title>
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --text: #18202c;
+      --muted: #5c667a;
+      --border: #e4e8f0;
+      --primary: #1f2937;
+      --apple-accent: #ff595e;
+      --apple-soft: #eef8df;
+      --apple-text: #347e25;
+      --omok-accent: #774821;
+      --omok-soft: #f7efe2;
+      --omok-text: #653c1b;
+      --arrow-accent: #2563eb;
+      --arrow-soft: #eaf1ff;
+      --arrow-text: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Helvetica Neue", sans-serif;
+      background: linear-gradient(160deg, #f8fafc 0%, #eef2f7 100%);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+    .brand h1 {
+      margin: 0 0 6px;
+      font-size: 30px;
+      letter-spacing: -0.03em;
+    }
+    .brand p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .lang-switch {
+      display: inline-flex;
+      gap: 4px;
+      background: #e9edf5;
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 7px 14px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+    }
+    .app-card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 22px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+    }
+    .app-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      letter-spacing: 0.01em;
+    }
+    .tag-apple { background: var(--apple-soft); color: var(--apple-text); }
+    .tag-omok { background: var(--omok-soft); color: var(--omok-text); }
+    .tag-arrow { background: var(--arrow-soft); color: var(--arrow-text); }
+    .app-card h2 {
+      margin: 0 0 8px;
+      font-size: 20px;
+      letter-spacing: -0.02em;
+    }
+    .app-card p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .btn {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      transition: opacity 0.15s ease;
+    }
+    .btn:hover { opacity: 0.88; }
+    .btn-apple { background: var(--apple-accent); color: #ffffff; }
+    .btn-omok { background: var(--omok-accent); color: #ffffff; }
+    .btn-arrow { background: var(--arrow-accent); color: #ffffff; }
+    .btn-ghost {
+      background: #f3f5f9;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .contact-card {
+      margin-top: 24px;
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 20px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .contact-card h3 {
+      margin: 0 0 4px;
+      font-size: 16px;
+    }
+    .contact-card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .contact-card a {
+      color: var(--arrow-accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .contact-card a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="ko"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <h1>Beom Games</h1>
+        <p data-lang="ko">앱 고객 지원 및 개인정보 처리방침 통합 안내 페이지</p>
+        <p data-lang="en">Official App Support &amp; Privacy Policy Hub</p>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language switch">
+        <button id="btn-ko" class="lang-btn active" onclick="setLang('ko')">한국어</button>
+        <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="app-card">
+        <div>
+          <span class="app-tag tag-apple">Puzzle · Arcade</span>
+          <h2 data-lang="ko">천하제일 사과게임</h2>
+          <h2 data-lang="en">Supreme Apple 10</h2>
+          <p data-lang="ko">합이 10이 되는 사과를 드래그해 지우는 17x10 가로 숫자 퍼즐 게임. 클래식, Game Center 랭크, 연습 모드를 지원합니다.</p>
+          <p data-lang="en">A fast-paced 17x10 landscape number puzzle where you drag apples totaling 10. Features Classic, Game Center Ranked, and Practice modes.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-apple" href="./apple/support.html" data-lang="ko">고객 지원 (FAQ)</a>
+          <a class="btn btn-apple" href="./apple/support.html" data-lang="en">App Support (FAQ)</a>
+          <a class="btn btn-ghost" href="./apple/privacy_policy.html" data-lang="ko">개인정보 처리방침</a>
+          <a class="btn btn-ghost" href="./apple/privacy_policy.html" data-lang="en">Privacy Policy</a>
+        </div>
+      </section>
+
+      <section class="app-card">
+        <div>
+          <span class="app-tag tag-omok">Board · Offline</span>
+          <h2 data-lang="ko">오목 - 오프라인 AI &amp; 2인 대전</h2>
+          <h2 data-lang="en">Omok - Offline AI &amp; 2P</h2>
+          <p data-lang="ko">초급부터 전문가 VCF AI, 정통 렌주룰·자유룰, 같은 Wi-Fi/핫스팟 근거리 2인 대전을 지원하는 오프라인 오목 앱입니다.</p>
+          <p data-lang="en">100% offline Gomoku with 4 AI tiers (Beginner to VCF Expert), Renju &amp; Freestyle rules, and local Wi-Fi/Hotspot Nearby 2P multiplayer.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-omok" href="./omok/support.html" data-lang="ko">고객 지원 (FAQ)</a>
+          <a class="btn btn-omok" href="./omok/support.html" data-lang="en">App Support (FAQ)</a>
+          <a class="btn btn-ghost" href="./omok/privacy_policy.html" data-lang="ko">개인정보 처리방침</a>
+          <a class="btn btn-ghost" href="./omok/privacy_policy.html" data-lang="en">Privacy Policy</a>
+        </div>
+      </section>
+
+      <section class="app-card">
+        <div>
+          <span class="app-tag tag-arrow">Puzzle · Offline</span>
+          <h2>Arrow Out: Shape Puzzle</h2>
+          <p data-lang="ko">화살표의 탈출 경로를 찾아 보드를 비우는 오프라인 두뇌 퍼즐 게임. 자유로운 확대/이동과 자동 저장을 지원합니다.</p>
+          <p data-lang="en">A clean offline logic puzzle where you clear blocked arrows in the right order, with smooth pinch-zoom and automatic local progress saving.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-arrow" href="./arrow-out/support.html" data-lang="ko">고객 지원 (FAQ)</a>
+          <a class="btn btn-arrow" href="./arrow-out/support.html" data-lang="en">App Support (FAQ)</a>
+          <a class="btn btn-ghost" href="./arrow-out/privacy_policy.html" data-lang="ko">개인정보 처리방침</a>
+          <a class="btn btn-ghost" href="./arrow-out/privacy_policy.html" data-lang="en">Privacy Policy</a>
+        </div>
+      </section>
+    </main>
+
+    <section class="contact-card">
+      <div>
+        <h3 data-lang="ko">개발자 문의</h3>
+        <h3 data-lang="en">Developer Contact</h3>
+        <p data-lang="ko">버그 제보, 개선 제안, 기타 문의는 이메일로 연락해 주세요.</p>
+        <p data-lang="en">For bug reports, feedback, or general inquiries, please reach out by email.</p>
+      </div>
+      <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a>
+    </section>
+
+    <footer class="footer">
+      &copy; 2026 Beom. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('en', lang === 'en');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    if (navigator.language && !navigator.language.toLowerCase().startsWith('ko')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>

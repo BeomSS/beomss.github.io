@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arrow Out: Shape Puzzle — 개인정보 처리방침 | Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fc;
+      --card: #ffffff;
+      --text: #182032;
+      --muted: #5a657d;
+      --accent: #2563eb;
+      --border: rgba(24, 32, 50, 0.1);
+      --soft: #eef3ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e121b;
+        --card: #171d2b;
+        --text: #eef2fa;
+        --muted: #98a3b8;
+        --accent: #60a5fa;
+        --border: rgba(255, 255, 255, 0.1);
+        --soft: rgba(96, 165, 250, 0.12);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .back-nav {
+      margin-bottom: 12px;
+      font-size: 13.5px;
+    }
+    .back-nav a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .back-nav a:hover { text-decoration: underline; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0; font-size: 25px; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 13.5px; margin: 0 0 18px; }
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--soft);
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 6px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+    .lang-btn.active { background: var(--accent); color: #ffffff; }
+    h2 {
+      margin-top: 24px;
+      margin-bottom: 8px;
+      font-size: 17px;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 5px;
+    }
+    p, li { color: var(--muted); font-size: 15px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="ko"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="back-nav">
+      <a href="../index.html" data-lang="ko">&larr; 전체 게임 (Beom Games)</a>
+      <a href="../index.html" data-lang="en">&larr; All Games (Beom Games)</a>
+    </nav>
+    <main class="card">
+      <div class="top-bar">
+        <h1 data-lang="ko">개인정보 처리방침</h1>
+        <h1 data-lang="en">Privacy Policy</h1>
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button id="btn-ko" class="lang-btn active" onclick="setLang('ko')">한국어</button>
+          <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+        </div>
+      </div>
+
+      <div data-lang="ko">
+        <p class="meta">앱 이름: Arrow Out: Shape Puzzle &middot; 시행일: 2026년 11월 23일</p>
+
+        <h2>1. 수집하는 개인정보</h2>
+        <p><strong>Arrow Out: Shape Puzzle</strong>(이하 "앱")은 사용자의 어떠한 개인정보도 수집, 저장, 전송하거나 제3자와 공유하지 않습니다.</p>
+        <ul>
+          <li>회원가입, 로그인, 계정 연동 기능이 없습니다.</li>
+          <li>광고 SDK, 분석 트래커, 위치 정보, 기기 식별자(IDFA)를 수집하지 않습니다.</li>
+          <li>외부 서버와의 네트워크 통신을 수행하지 않으며 오프라인으로 동작합니다.</li>
+        </ul>
+
+        <h2>2. 기기 내 로컬 저장 데이터</h2>
+        <p>앱은 사용자의 원활한 게임 진행을 위해 현재 스테이지, 진행 상태, 테마(라이트/다크), 사운드 및 햅틱 설정만 사용자 기기 내부(Apple <code>UserDefaults</code>)에 저장합니다. 이 정보는 기기 밖으로 전송되지 않으며, 앱을 삭제하면 함께 삭제됩니다.</p>
+
+        <h2>3. 아동의 개인정보 보호</h2>
+        <p>앱은 연령에 관계없이 개인정보를 일절 수집하지 않으므로 아동의 개인정보를 안전하게 보호합니다.</p>
+
+        <h2>4. 문의처</h2>
+        <p>개인정보 처리방침과 관련한 문의 사항은 아래 이메일 또는 지원 페이지를 통해 연락해 주세요.<br />
+        <strong>이메일:</strong> <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a></p>
+
+        <div class="footer">
+          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <a href="./support.html">고객 지원 페이지</a>
+        </div>
+      </div>
+
+      <div data-lang="en">
+        <p class="meta">App: Arrow Out: Shape Puzzle &middot; Effective Date: November 23, 2026</p>
+
+        <h2>1. Information We Collect</h2>
+        <p><strong>Arrow Out: Shape Puzzle</strong> ("the App") does <strong>not</strong> collect, store, transmit, or share any personal data or usage analytics.</p>
+        <ul>
+          <li>No account creation or login is required.</li>
+          <li>No third-party analytics, advertising SDKs, or tracking identifiers (IDFA) are included.</li>
+          <li>The App operates offline and does not transmit data to external servers.</li>
+        </ul>
+
+        <h2>2. Local On-Device Storage</h2>
+        <p>To preserve your gameplay experience, the App stores only your current level progress, active puzzle session, theme preference (Light/Dark), and sound/haptic settings locally on your device via Apple's <code>UserDefaults</code>. This data never leaves your device and is removed when you uninstall the App.</p>
+
+        <h2>3. Children's Privacy</h2>
+        <p>Because the App collects zero personal data from any user, it is safe for players of all ages.</p>
+
+        <h2>4. Contact</h2>
+        <p>If you have any questions about this Privacy Policy, please visit our <a href="./support.html">Support Page</a> or email us at <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a>.</p>
+
+        <div class="footer">
+          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <a href="./support.html">Support Page</a>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('en', lang === 'en');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    if (navigator.language && !navigator.language.toLowerCase().startsWith('ko')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>

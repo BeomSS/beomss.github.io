@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>오목 (Omok) — 개인정보 처리방침 | Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f5efe2;
+      --card: #fffbf4;
+      --border: #dfd1bc;
+      --accent: #774821;
+      --ink: #171410;
+      --muted: #564c3f;
+      --soft: #f6ede0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Helvetica Neue", sans-serif;
+      background: linear-gradient(145deg, #f5efe2 0%, #ede3cf 100%);
+      color: var(--ink);
+      line-height: 1.72;
+      padding: 28px 16px 64px;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .back-nav {
+      margin-bottom: 12px;
+      font-size: 13.5px;
+    }
+    .back-nav a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .back-nav a:hover { text-decoration: underline; }
+    .card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 26px;
+      box-shadow: 0 10px 26px rgba(68, 45, 22, 0.08);
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0; font-size: 25px; color: var(--ink); }
+    .updated { font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--soft);
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 6px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+    .lang-btn.active { background: var(--ink); color: #ffffff; }
+    h2 {
+      margin-top: 24px;
+      margin-bottom: 8px;
+      font-size: 17px;
+      color: var(--accent);
+      border-bottom: 2px solid #efe4d2;
+      padding-bottom: 5px;
+    }
+    p, li { color: var(--muted); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); font-weight: 700; }
+    .footer {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1.5px solid #eadfcd;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="ko"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="back-nav">
+      <a href="../index.html" data-lang="ko">&larr; 전체 게임 (Beom Games)</a>
+      <a href="../index.html" data-lang="en">&larr; All Games (Beom Games)</a>
+    </nav>
+    <div class="card">
+      <div class="top-bar">
+        <h1 data-lang="ko">개인정보 처리방침</h1>
+        <h1 data-lang="en">Privacy Policy</h1>
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button id="btn-ko" class="lang-btn active" onclick="setLang('ko')">한국어</button>
+          <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+        </div>
+      </div>
+
+      <div data-lang="ko">
+        <div class="updated">시행일: 2026년 11월 24일 | 앱 이름: 오목 (Omok)</div>
+
+        <h2>1. 개인정보의 수집 및 이용</h2>
+        <p>본 앱(「오목」)은 어떠한 개인정보도 수집, 저장, 전송하거나 제3자에게 제공하지 않습니다.</p>
+        <ul>
+          <li>회원가입, 로그인, 계정 연동 기능이 없습니다.</li>
+          <li>광고 SDK, 분석(Analytics) SDK, 추적(Tracking) 기술을 사용하지 않습니다.</li>
+          <li>대국 설정, 난이도별 전적, 진행 중인 대국 정보는 오직 사용자의 기기 내부(로컬 저장소)에만 보관되며 외부 서버로 전송되지 않습니다.</li>
+        </ul>
+
+        <h2>2. 로컬 네트워크 권한 안내</h2>
+        <p>본 앱은 선택 기능인 「근거리 2인 대전」을 제공하기 위해 로컬 네트워크(Wi-Fi 및 개인용 핫스팟) 접근 권한을 요청할 수 있습니다.</p>
+        <ul>
+          <li>이 권한은 같은 네트워크에 연결된 주변 기기를 검색(Bonjour/mDNS)하고 두 기기 간 대국 데이터(착수 좌표 등)를 직접 송수신하는 용도로만 사용됩니다.</li>
+          <li>해당 통신은 로컬 네트워크 내부에서만 이루어지며 외부 인터넷 서버로 전송되거나 저장되지 않습니다.</li>
+        </ul>
+
+        <h2>3. 아동의 개인정보 보호</h2>
+        <p>본 앱은 개인정보를 전혀 수집하지 않으므로 만 14세 미만 아동의 개인정보 또한 수집하지 않습니다.</p>
+
+        <h2>4. 개인정보 처리방침의 변경</h2>
+        <p>본 방침의 내용이 변경되는 경우 앱 업데이트 또는 본 페이지를 통해 공지합니다.</p>
+
+        <h2>5. 문의처</h2>
+        <p>개인정보 처리방침에 관한 문의는 아래 이메일로 연락해 주세요.<br />
+        <strong>이메일:</strong> <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a></p>
+
+        <div class="footer">
+          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <a href="./support.html">고객 지원 페이지</a>
+        </div>
+      </div>
+
+      <div data-lang="en">
+        <div class="updated">Effective Date: November 24, 2026 | App Name: Omok</div>
+
+        <h2>1. Data Collection</h2>
+        <p><strong>Omok</strong> does <strong>not</strong> collect, store, share, or transmit any personal data.</p>
+        <ul>
+          <li>No account creation or sign-in is required.</li>
+          <li>No third-party advertising, analytics, or tracking SDKs are included.</li>
+          <li>Game preferences, AI match statistics, and saved games are stored strictly on your device and never leave your device.</li>
+        </ul>
+
+        <h2>2. Local Network Permission</h2>
+        <p>Omok requests optional Local Network access solely to support the "Nearby 2P" peer-to-peer multiplayer feature over the same Wi-Fi network or Personal Hotspot (via Bonjour/mDNS and direct local WebSocket). No data is sent to any external server.</p>
+
+        <h2>3. Children's Privacy</h2>
+        <p>Because the App collects zero personal data from any user, it does not collect personal information from children.</p>
+
+        <h2>4. Policy Updates</h2>
+        <p>Any updates to this Privacy Policy will be posted on this page or announced through app updates.</p>
+
+        <h2>5. Contact</h2>
+        <p>If you have any questions regarding this Privacy Policy, please contact:<br />
+        <strong>Email:</strong> <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a></p>
+
+        <div class="footer">
+          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <a href="./support.html">Support Page</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('en', lang === 'en');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    if (navigator.language && !navigator.language.toLowerCase().startsWith('ko')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
