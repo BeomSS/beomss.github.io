@@ -94,6 +94,13 @@
     p, li { color: var(--muted); }
     ul { padding-left: 20px; }
     li { margin-bottom: 6px; }
+    code {
+      background: var(--soft);
+      color: var(--ink);
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 0.92em;
+    }
     a {
       color: var(--accent);
       font-weight: 700;
@@ -133,28 +140,48 @@
       </div>
 
       <div data-lang="ko">
-        <div class="updated">시행일: 2026년 11월 28일 | 앱 이름: 체스 / Chess (com.beom.chess)</div>
+        <div class="updated">최종 시행일: 2026년 12월 1일 | 앱 이름: 체스 (Chess / com.beom.chess)</div>
 
-        <h2>1. 수집하는 개인정보 항목</h2>
-        <p><strong>'체스(Chess)' 앱은 어떠한 개인정보도 수집, 저장, 외부 전송하지 않습니다.</strong></p>
+        <h2>1. 개인정보의 수집 및 보관</h2>
+        <p>본 앱(체스)의 개발자는 사용자의 이름, 이메일, 전화번호 등 개인을 직접 식별할 수 있는 정보를 자체 서버에 수집하거나 저장하지 않습니다.</p>
         <ul>
-          <li>회원가입, 로그인, 계정 연동이 필요하지 않습니다.</li>
-          <li>광고 SDK, 외부 분석(Analytics) SDK, 사용자 추적(Tracking) 기술을 사용하지 않습니다.</li>
-          <li>모든 AI 대국, 로컬 2인 대국, 설정, 전적 기록, 진행 중인 기보는 오직 사용자의 기기 내부(로컬 저장소)에만 저장되며 앱 삭제 시 함께 제거됩니다.</li>
+          <li>회원가입, 로그인, 계정 연동 기능이 없습니다.</li>
+          <li>게임 설정, 대국 규칙, 난이도별 전적, 진행 중인 이어하기 대국, 최근 대전 기록(AI·2인 각 최대 20판) 및 사용자가 저장한 기보(보관함)는 오직 사용자의 기기 내부(로컬 저장소)에만 보관되며 앱 삭제 시 함께 제거됩니다.</li>
         </ul>
 
-        <h2>2. 기기 권한 사용 안내</h2>
+        <h2>2. 제3자 광고 SDK (Google AdMob) 및 앱 추적 투명성(ATT)</h2>
+        <p>본 앱은 무료 서비스 운영을 위해 제3자 광고 플랫폼인 <strong>Google AdMob</strong>을 사용합니다.</p>
         <ul>
-          <li><strong>로컬 네트워크 (iOS: NSLocalNetworkUsageDescription / Bonjour _chess._tcp)</strong>: 같은 Wi-Fi 또는 개인용 핫스팟에 연결된 주변 기기를 자동으로 탐색하고, 외부 서버 없이 직접 2인 체스 대전을 진행하는 용도로만 사용됩니다.</li>
-          <li><strong>Wi-Fi / 네트워크 상태 (Android: ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE, INTERNET)</strong>: 동일 목적의 근거리 LAN 2인 대전(mDNS 탐색 및 로컬 WebSocket 통신)에만 사용되며 외부 인터넷 서버로 데이터를 전송하지 않습니다.</li>
-          <li>근거리 대국 시 사용자가 입력하는 닉네임은 대국 중인 상대방 기기에만 일시적으로 표시되며, 외부 서버에 기록되거나 보관되지 않습니다.</li>
+          <li>배너 광고는 비대국 화면(메인, 대전 기록, 복기, 게임 결과) 하단에만 표시되며, 실제 대국 진행 중에는 배너 광고가 노출되지 않습니다. 게임 완료 시 전면 광고는 세션당 최대 1회 노출됩니다.</li>
+          <li>Google AdMob은 광고 제공, 빈도 제한, 성과 측정 및 부정 클릭 방지를 위해 기기 식별자(IDFA 등), 대략적인 위치(IP 기반), 광고 상호작용 및 진단 데이터를 처리할 수 있습니다.</li>
+          <li>iOS 기기에서는 최초 실행 시 <strong>앱 추적 투명성(ATT)</strong> 권한을 요청합니다. 추적을 거부하더라도 체스의 모든 게임 기능은 동일하게 이용할 수 있으며, 이 경우 비맞춤형 광고가 표시됩니다.</li>
+          <li>권한 설정은 iOS <em>설정 &gt; 개인정보 보호 및 보안 &gt; 추적</em>에서 언제든지 변경할 수 있습니다.</li>
+          <li>Google의 데이터 처리 방식은 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a>을 참고해 주세요.</li>
         </ul>
 
-        <h2>3. 제3자 제공 및 아동 보호</h2>
-        <p>당사는 개인정보를 수집하지 않으므로 제3자에게 제공하거나 위탁하는 정보가 없습니다. 본 앱은 만 14세 미만 아동을 포함한 모든 연령층이 개인정보 노출 우려 없이 안전하게 이용할 수 있습니다.</p>
+        <h2>3. 충돌 진단 도구 (Firebase Crashlytics)</h2>
+        <p>본 앱은 오류 수정과 안정성 향상을 위해 Google의 <strong>Firebase Crashlytics</strong>를 사용합니다.</p>
+        <ul>
+          <li>앱 비정상 종료 시 충돌 로그, 기기 모델, OS 버전, 앱 버전, 설치 단위 익명 식별자(Crashlytics Installation UUID) 등 익명 진단 정보가 수집될 수 있습니다.</li>
+          <li>이 정보는 오직 앱 안정성 개선 목적으로만 사용되며, 사용자의 신원이나 기보 내용과 연결되지 않고 광고 추적에 사용되지 않습니다.</li>
+          <li>자세한 내용은 <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase 개인정보 및 보안 안내</a>를 참고해 주세요.</li>
+        </ul>
 
-        <h2>4. 문의처</h2>
-        <p>개인정보 보호와 관련한 문의는 아래로 연락해 주세요.<br />
+        <h2>4. 로컬 네트워크 권한 안내</h2>
+        <p>본 앱은 선택 기능인 <strong>근거리 2인 대전</strong>을 제공하기 위해 로컬 네트워크(iOS: <code>NSLocalNetworkUsageDescription</code> / Bonjour <code>_chess._tcp</code>) 접근 권한을 요청할 수 있습니다.</p>
+        <ul>
+          <li>이 권한은 같은 Wi-Fi 또는 개인용 핫스팟에 연결된 주변 기기를 검색하고 두 기기 간 대국 데이터(착수 수순, 닉네임 등)를 직접 송수신하는 용도로만 사용됩니다.</li>
+          <li>해당 대국 통신은 로컬 네트워크 내부에서만 이루어지며 외부 서버로 전송되거나 보관되지 않습니다.</li>
+        </ul>
+
+        <h2>5. 아동의 개인정보 보호</h2>
+        <p>본 앱은 개발자 자체적으로 만 14세 미만 아동의 개인정보를 수집하거나 저장하지 않습니다.</p>
+
+        <h2>6. 개인정보 처리방침의 변경</h2>
+        <p>본 방침의 내용이 변경되는 경우 앱 업데이트 또는 본 페이지를 통해 공지합니다.</p>
+
+        <h2>7. 문의처</h2>
+        <p>개인정보 처리방침에 관한 문의는 아래 이메일로 연락해 주세요.<br />
         <strong>이메일:</strong> <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a></p>
 
         <div class="footer">
@@ -164,27 +191,42 @@
       </div>
 
       <div data-lang="en">
-        <div class="updated">Effective Date: November 28, 2026 | App Name: Chess (com.beom.chess)</div>
+        <div class="updated">Effective Date: December 1, 2026 | App Name: Chess (com.beom.chess)</div>
 
-        <h2>1. Personal Data Collected</h2>
-        <p><strong>Chess does not collect, store, or transmit any personal data to external servers.</strong></p>
+        <h2>1. Data Storage &amp; Direct Collection</h2>
+        <p>The developer of Chess does <strong>not</strong> collect or store personally identifiable information (such as your name, email, or phone number) on any external server.</p>
         <ul>
-          <li>No registration, sign-in, or account linking is required.</li>
-          <li>No advertising SDKs, third-party analytics SDKs, or user tracking technologies are used.</li>
-          <li>All AI matches, local 2P matches, settings, win/loss statistics, and saved game notations are stored strictly on your device (local storage) and are removed when the app is uninstalled.</li>
+          <li>No account creation or sign-in is required.</li>
+          <li>Game preferences, match rules, AI win/draw/loss statistics, unfinished resume matches, recent match history (up to 20 games per category), and permanently bookmarked replays are stored locally on your device and removed when the app is uninstalled.</li>
         </ul>
 
-        <h2>2. Device Permissions</h2>
+        <h2>2. Third-Party Advertising (Google AdMob) &amp; App Tracking Transparency (ATT)</h2>
+        <p>Chess uses <strong>Google AdMob</strong> to display compact banners on non-gameplay screens (Home, Match History, Replay, Game Result) and at most one interstitial ad per session after a match completes so the app can remain free to play. Banner ads are never shown during active gameplay.</p>
         <ul>
-          <li><strong>Local Network (iOS: NSLocalNetworkUsageDescription / Bonjour _chess._tcp)</strong>: Used solely to discover nearby devices on the same Wi-Fi network or Personal Hotspot and play direct peer-to-peer 2-player chess without any external server.</li>
-          <li><strong>Wi-Fi / Network State (Android: ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE, INTERNET)</strong>: Used solely for the same local LAN 2P feature (mDNS discovery and local WebSocket communication); no data is transmitted to external internet servers.</li>
-          <li>Any nickname entered for a nearby match is displayed temporarily on your opponent's device during the match and is never logged or retained on an external server.</li>
+          <li>Google AdMob may collect and process device identifiers (such as IDFA when permitted), coarse IP-based location, ad interaction data, and diagnostic information for ad delivery, frequency capping, measurement, and fraud prevention.</li>
+          <li>On iOS, you will see Apple's <strong>App Tracking Transparency (ATT)</strong> prompt. If you choose not to allow tracking, you can still use every feature of Chess with non-personalized ads.</li>
+          <li>You can change your tracking preference at any time in iOS <em>Settings &gt; Privacy &amp; Security &gt; Tracking</em>.</li>
+          <li>For more details on how Google handles data, please review the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</li>
         </ul>
 
-        <h2>3. Third-Party Sharing &amp; Children's Privacy</h2>
-        <p>Because we do not collect any personal information, no data is shared with or entrusted to third parties. Users of all ages, including children under 14, can safely enjoy the app without privacy concerns.</p>
+        <h2>3. Crash Diagnostics (Firebase Crashlytics)</h2>
+        <p>Chess uses Google's <strong>Firebase Crashlytics</strong> to monitor app stability and diagnose unexpected crashes.</p>
+        <ul>
+          <li>When a crash occurs, anonymized diagnostic information such as crash traces, device model, OS version, app version, and an anonymous installation UUID may be collected.</li>
+          <li>This data is used solely to fix bugs and improve app reliability. It is not linked to your personal identity or chess move records, and is not used for tracking.</li>
+          <li>For details, see <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a>.</li>
+        </ul>
 
-        <h2>4. Contact</h2>
+        <h2>4. Local Network Permission</h2>
+        <p>Chess requests optional Local Network access (iOS: <code>NSLocalNetworkUsageDescription</code> / Bonjour <code>_chess._tcp</code>) solely to support the <strong>Nearby 2P</strong> peer-to-peer multiplayer feature over the same Wi-Fi network or Personal Hotspot via direct local WebSocket communication. Match data and temporary nicknames are never sent to an external server.</p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>The developer does not knowingly collect personal information from children under 13 (or the applicable age in your jurisdiction).</p>
+
+        <h2>6. Changes to This Policy</h2>
+        <p>If this policy is updated, changes will be posted on this page and reflected in app updates.</p>
+
+        <h2>7. Contact</h2>
         <p>If you have any questions regarding this Privacy Policy, please contact:<br />
         <strong>Email:</strong> <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a></p>
 
