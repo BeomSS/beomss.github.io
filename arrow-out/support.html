@@ -34,6 +34,7 @@
       background: var(--bg);
       color: var(--text);
       line-height: 1.7;
+      min-height: 100vh;
     }
     .container {
       max-width: 780px;
@@ -163,12 +164,24 @@
           <p class="faq-a">앞 경로에 다른 화살표가 가로막고 있을 때 발생합니다. 빨간색 표시는 해당 화살표가 탈출할 때까지 유지되므로, 먼저 막고 있는 화살표를 비워 주세요.</p>
         </div>
         <div class="faq-item">
+          <div class="faq-q">Q. 힌트와 하트 +1 이어하기는 어떻게 이용하나요?</div>
+          <p class="faq-a">레벨 5까지는 무료로 사용할 수 있으며, 레벨 6부터는 버튼에 표시된 <strong>AD</strong> 뱃지를 통해 짧은 보상형 광고를 끝까지 시청하면 힌트 또는 하트 1개 복구 보상을 받을 수 있습니다. 이미 힌트가 표시된 화살표가 보드에 남아 있을 때 힌트 버튼을 다시 누르면 광고 없이 해당 위치로 바로 이동합니다.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. 광고가 불러와지지 않을 때는 어떻게 하나요?</div>
+          <p class="faq-a">보상형 광고는 인터넷 연결이 필요합니다. 오프라인이거나 일시적인 네트워크 오류가 발생한 경우 알림창의 <strong>다시 시도</strong>를 누르거나 네트워크 연결을 확인한 뒤 잠시 후 다시 시도해 주세요.</p>
+        </div>
+        <div class="faq-item">
           <div class="faq-q">Q. 큰 보드에서 화살표를 확대해서 보고 싶어요.</div>
           <p class="faq-a">두 손가락으로 핀치 줌하거나 드래그해 보드를 자유롭게 이동할 수 있으며, 하단의 <strong>화면맞춤</strong> 버튼으로 전체 보드로 즉시 돌아올 수 있습니다.</p>
         </div>
         <div class="faq-item">
           <div class="faq-q">Q. 앱을 닫으면 진행 중인 스테이지가 사라지나요?</div>
           <p class="faq-a">아니요. 진행 상태는 기기에 자동 저장되어 앱을 다시 열면 멈춘 위치부터 바로 이어서 플레이할 수 있습니다.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. 맞춤형 광고 추적 권한(ATT) 및 오류 진단</div>
+          <p class="faq-a">추적 권한은 iOS <strong>설정 &gt; 개인정보 보호 및 보안 &gt; 추적</strong>에서 언제든 변경할 수 있으며, 앱 안정성 개선을 위해 익명 오류 진단(Firebase Crashlytics)이 사용됩니다.</p>
         </div>
 
         <h2>문의하기</h2>
@@ -189,12 +202,24 @@
           <p class="faq-a">An arrow turns red when its escape path is blocked by another arrow. It stays highlighted until you clear the path and free it.</p>
         </div>
         <div class="faq-item">
+          <div class="faq-q">Q. How do Hints and Continue (+1 Heart) work?</div>
+          <p class="faq-a">Both features are completely free through Level 5. Starting from Level 6, buttons marked with an <strong>AD</strong> badge let you watch a short rewarded ad to unlock a hint or restore 1 heart and continue from your current board. Tapping Hint again while a hinted arrow is still on the board refocuses on it for free without another ad.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. What if a rewarded ad fails to load?</div>
+          <p class="faq-a">Rewarded ads require an active internet connection. If you are offline or encounter a temporary network issue, tap <strong>Retry</strong> in the prompt or check your connection and try again shortly.</p>
+        </div>
+        <div class="faq-item">
           <div class="faq-q">Q. How do I navigate large boards?</div>
           <p class="faq-a">Pinch with two fingers to zoom in/out and drag to pan smoothly. Tap <strong>Fit</strong> on the bottom bar to recenter the entire board at any time.</p>
         </div>
         <div class="faq-item">
           <div class="faq-q">Q. Is my progress saved automatically?</div>
           <p class="faq-a">Yes. Your level and current board state are saved locally on your device so you can resume right where you left off.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. Ad Tracking (ATT) &amp; Stability Diagnostics</div>
+          <p class="faq-a">You can manage tracking preferences anytime in iOS <strong>Settings &gt; Privacy &amp; Security &gt; Tracking</strong>. Anonymous crash diagnostics (Firebase Crashlytics) are used solely to improve app stability.</p>
         </div>
 
         <h2>Contact Us</h2>
