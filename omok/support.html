@@ -1,243 +1,267 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>오목 (Omok) — 고객 지원 | App Support</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오목 · Omok — 고객 지원 / App Support</title>
   <style>
     :root {
-      --bg: #f5efe2;
-      --card: #fffbf4;
-      --border: #dfd1bc;
-      --accent: #774821;
-      --ink: #171410;
-      --muted: #564c3f;
-      --soft: #f6ede0;
+      --surface: #f7f2e8;
+      --card: #fffcf6;
+      --ink: #1f1a14;
+      --ink-muted: #5a5045;
+      --accent: #8b5a2b;
+      --border: rgba(139, 90, 43, 0.22);
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Helvetica Neue", sans-serif;
-      background: linear-gradient(145deg, #f5efe2 0%, #ede3cf 100%);
+      padding: 28px 16px 48px;
+      background: var(--surface);
       color: var(--ink);
-      line-height: 1.68;
-      padding: 28px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Helvetica Neue", sans-serif;
+      line-height: 1.65;
     }
-    .container { max-width: 780px; margin: 0 auto; }
-    .back-nav {
-      margin-bottom: 12px;
-      font-size: 13.5px;
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
     }
-    .back-nav a {
-      text-decoration: none;
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(139, 90, 43, 0.12);
       color: var(--accent);
+      font-size: 12.5px;
       font-weight: 700;
-    }
-    .back-nav a:hover { text-decoration: underline; }
-    .card {
-      background: var(--card);
-      border: 2px solid var(--border);
-      border-radius: 22px;
-      padding: 28px 26px;
-      box-shadow: 0 10px 26px rgba(68, 45, 22, 0.08);
-    }
-    .top-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin-bottom: 18px;
+      margin-bottom: 10px;
     }
     h1 {
-      margin: 0 0 4px;
-      font-size: 26px;
-      color: var(--ink);
+      margin: 0 0 6px;
+      font-size: 28px;
+      font-weight: 900;
       letter-spacing: -0.02em;
     }
     .subtitle {
-      margin: 0;
-      font-size: 14px;
-      color: var(--muted);
+      margin: 0 0 18px;
+      color: var(--ink-muted);
+      font-size: 14.5px;
     }
-    .lang-switch {
+    .lang-nav {
       display: inline-flex;
-      gap: 6px;
-      background: var(--soft);
-      padding: 4px;
+      gap: 8px;
+      background: var(--card);
+      padding: 5px;
       border-radius: 12px;
       border: 1px solid var(--border);
     }
-    .lang-btn {
-      border: none;
-      background: transparent;
-      color: var(--muted);
+    .lang-nav a {
+      padding: 7px 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 13.5px;
       font-weight: 700;
-      font-size: 13px;
-      padding: 6px 12px;
-      border-radius: 9px;
-      cursor: pointer;
+      color: var(--ink);
     }
-    .lang-btn.active {
+    .lang-nav a.primary {
       background: var(--ink);
       color: #ffffff;
     }
+    section.card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 22px;
+      margin-bottom: 18px;
+    }
     h2 {
-      margin-top: 26px;
-      margin-bottom: 10px;
-      font-size: 18px;
-      color: var(--accent);
-      border-bottom: 2px solid #efe4d2;
-      padding-bottom: 6px;
-    }
-    .faq-item {
-      background: #ffffff;
-      border: 1.5px solid #eadfcd;
-      border-radius: 14px;
-      padding: 14px 16px;
-      margin-bottom: 10px;
-    }
-    .faq-q {
+      margin: 0 0 12px;
+      font-size: 20px;
       font-weight: 800;
-      margin-bottom: 5px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--accent);
+    }
+    .qa {
+      margin-bottom: 14px;
+    }
+    .qa strong {
+      display: block;
+      margin-bottom: 4px;
       color: var(--ink);
     }
-    .faq-a, .faq-item li {
+    .qa p, .qa ul {
       margin: 0;
-      color: var(--muted);
+      color: var(--ink-muted);
       font-size: 14.5px;
     }
-    .faq-item ul {
-      margin: 6px 0 0;
-      padding-left: 18px;
+    .qa ul {
+      padding-left: 20px;
+      margin-top: 4px;
     }
-    .faq-item li { margin-bottom: 5px; }
     .contact-box {
-      background: var(--soft);
-      border: 1.5px solid var(--border);
-      border-radius: 16px;
-      padding: 16px 18px;
-      margin-top: 14px;
-      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 10px;
+      font-size: 14.5px;
     }
-    a {
+    a.link {
       color: var(--accent);
       font-weight: 700;
+      text-decoration: underline;
     }
-    .footer {
+    footer {
+      text-align: center;
       margin-top: 26px;
-      padding-top: 16px;
-      border-top: 1.5px solid #eadfcd;
       font-size: 13px;
-      color: var(--muted);
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px;
+      color: var(--ink-muted);
     }
-    [data-lang="en"] { display: none; }
-    body.en [data-lang="ko"] { display: none; }
-    body.en [data-lang="en"] { display: block; }
   </style>
 </head>
 <body>
   <div class="container">
-    <nav class="back-nav">
-      <a href="../index.html" data-lang="ko">&larr; 전체 게임 (Beom Games)</a>
-      <a href="../index.html" data-lang="en">&larr; All Games (Beom Games)</a>
-    </nav>
-    <div class="card">
-      <div class="top-bar">
-        <div>
-          <h1 data-lang="ko">오목 &middot; Omok</h1>
-          <h1 data-lang="en">Omok &middot; Offline AI &amp; 2P</h1>
-          <p class="subtitle" data-lang="ko">오프라인 AI &amp; 2인 대전 고객 지원 페이지</p>
-          <p class="subtitle" data-lang="en">App Support &amp; Frequently Asked Questions</p>
-        </div>
-        <div class="lang-switch" role="group" aria-label="Language switch">
-          <button id="btn-ko" class="lang-btn active" onclick="setLang('ko')">한국어</button>
-          <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
-        </div>
+    <header>
+      <div class="badge">v1.0.2 · Offline AI &amp; 2P</div>
+      <h1>오목 · Omok</h1>
+      <p class="subtitle">오프라인 AI &amp; 2인 대전 고객 지원 페이지 / App Support</p>
+      <nav class="lang-nav" aria-label="Language navigation">
+        <a class="primary" href="#ko">한국어 지원</a>
+        <a href="#en">English Support</a>
+        <a href="/privacy_policy.html">개인정보 처리방침 / Privacy</a>
+      </nav>
+    </header>
+
+    <section id="ko" class="card">
+      <h2>한국어 고객 지원</h2>
+      <p style="margin-top:0;color:var(--ink-muted);font-size:14.5px;">
+        <strong>오목 - 오프라인 AI &amp; 2인 대전</strong>을 이용해 주셔서 감사합니다.
+        앱 사용 중 불편 사항, 버그 제보, 개선 의견이 있으시면 언제든지 아래 이메일로 문의해 주세요.
+      </p>
+
+      <h3>자주 묻는 질문 (FAQ)</h3>
+
+      <div class="qa">
+        <strong>Q. 인터넷 없이 비행기 모드에서도 플레이할 수 있나요?</strong>
+        <p>네. 4단계 AI 대전(초급~연속 4목 VCF 전문가)과 로컬 2인 대전, 대전 기록 및 기보 복기 기능은 100% 오프라인으로 동작하며 로그인이나 외부 서버가 필요하지 않습니다.</p>
       </div>
 
-      <div data-lang="ko">
-        <p><strong>오목 - 오프라인 AI &amp; 2인 대전</strong>을 이용해 주셔서 감사합니다. 앱 사용 중 불편 사항, 버그 제보, 개선 의견이 있으시면 언제든지 아래 이메일로 문의해 주세요.</p>
-
-        <h2>자주 묻는 질문 (FAQ)</h2>
-        <div class="faq-item">
-          <div class="faq-q">Q. 인터넷 없이 비행기 모드에서도 플레이할 수 있나요?</div>
-          <p class="faq-a">네. AI 대전(초급~전문가 VCF)과 로컬 2인 대전은 100% 오프라인으로 동작하며, 로그인이나 외부 서버가 필요하지 않습니다.</p>
-        </div>
-        <div class="faq-item">
-          <div class="faq-q">Q. 흑돌에 빨간 X 표시가 뜨고 돌을 놓을 수 없어요.</div>
-          <p class="faq-a">정통 <strong>렌주룰</strong>이 적용된 상태입니다. 렌주룰에서는 선공인 흑돌에 3-3, 4-4, 장목(6목 이상) 금수가 적용되며 정확히 5목으로만 승리할 수 있습니다. 금수 없이 즐기고 싶으시면 홈 화면의 룰 설정에서 <strong>자유룰</strong>로 변경해 주세요.</p>
-        </div>
-        <div class="faq-item">
-          <div class="faq-q">Q. 근거리 2인 대전에서 주변 방이 보이지 않거나 연결이 안 돼요.</div>
-          <ul>
-            <li>두 기기가 같은 Wi-Fi 또는 한쪽 기기의 개인용 핫스팟에 연결되어 있는지 확인해 주세요.</li>
-            <li>iOS 기기라면 <em>설정 &gt; 오목 &gt; 로컬 네트워크</em> 권한이 허용되어 있는지 확인해 주세요.</li>
-            <li>자동 검색이 지연될 경우 방장 화면에 표시된 <strong>직접 연결 주소(IP:포트)</strong>를 게스트 화면 하단에 입력해 바로 연결할 수 있습니다.</li>
-          </ul>
-        </div>
-
-        <h2>문의하기</h2>
-        <div class="contact-box">
-          <strong>지원 이메일:</strong> <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a><br />
-          <small>문의 시 기기 모델, OS 버전, 앱 버전을 함께 적어 주시면 더 빠르게 확인해 드릴 수 있습니다.</small>
-        </div>
-
-        <div class="footer">
-          <span>&copy; 2026 Beom. All rights reserved.</span>
-          <a href="./privacy_policy.html">개인정보 처리방침</a>
-        </div>
+      <div class="qa">
+        <strong>Q. 대전 기록은 몇 판까지 저장되며, 중요한 기보는 따로 보관할 수 있나요?</strong>
+        <p>홈 화면 우상단의 <strong>기록</strong> 버튼에서 <strong>AI 대전</strong>과 <strong>2인 대전(로컬·근거리)</strong> 각각의 최근 20판이 자동 저장됩니다. 마음에 드는 기보의 <strong>저장(북마크)</strong> 아이콘을 누르면 <strong>저장됨</strong> 탭에 영구 보관되며, 수동으로 삭제하기 전까지 자동으로 지워지지 않습니다.</p>
       </div>
 
-      <div data-lang="en">
-        <p>Thank you for playing <strong>Omok - Offline AI &amp; 2P</strong>. If you encounter any issues, bugs, or have suggestions, please reach out via email below.</p>
-
-        <h2>Frequently Asked Questions (FAQ)</h2>
-        <div class="faq-item">
-          <div class="faq-q">Q. Can I play completely offline or in Airplane Mode?</div>
-          <p class="faq-a">Yes. All 4 AI tiers (Beginner through VCF Expert) and Local 2P pass-and-play work 100% offline with no login or external server.</p>
-        </div>
-        <div class="faq-item">
-          <div class="faq-q">Q. Why are red X markers blocking certain moves for Black?</div>
-          <p class="faq-a"><strong>Renju</strong> rules are active by default, where Black is restricted from 3-3, 4-4, and overline (6+ stones) moves and must win with an exact 5-in-a-row. To play without restrictions, open <em>Match Rules</em> on the home screen and switch to <strong>Freestyle</strong>.</p>
-        </div>
-        <div class="faq-item">
-          <div class="faq-q">Q. Nearby 2P room isn't appearing or fails to connect.</div>
-          <ul>
-            <li>Make sure both devices are connected to the same Wi-Fi network or one device's Personal Hotspot.</li>
-            <li>On iOS, verify that <em>Settings &gt; Omok &gt; Local Network</em> permission is enabled.</li>
-            <li>If auto-discovery is slow on a restricted network, enter the <strong>Direct Address (IP:Port)</strong> shown on the Host screen into the manual connection form on the Guest device.</li>
-          </ul>
-        </div>
-
-        <h2>Contact</h2>
-        <div class="contact-box">
-          <strong>Support Email:</strong> <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a><br />
-          <small>Including your device model, OS version, and app version helps us resolve issues faster.</small>
-        </div>
-
-        <div class="footer">
-          <span>&copy; 2026 Beom. All rights reserved.</span>
-          <a href="./privacy_policy.html">Privacy Policy</a>
-        </div>
+      <div class="qa">
+        <strong>Q. 복기 화면에서 특정 수순부터 다시 두어볼 수 있나요?</strong>
+        <p>네. AI 대전 복기(대전 기록 복기 및 게임 직후 복기)에서 원하는 수순으로 이동한 뒤 <strong>현재 상태에서 재대국</strong>을 누르면 그 국면 그대로 AI와 연습 대국을 이어갈 수 있습니다. 연습 대국은 전적 통계와 대전 기록에 영향을 주지 않습니다.</p>
       </div>
-    </div>
+
+      <div class="qa">
+        <strong>Q. 전문가 AI가 오래 생각할 때 바로 두게 할 수 있나요?</strong>
+        <p>AI가 깊이 수읽기 중 일정 시간이 지나면 상단에 <strong>바로 두기</strong> 배너가 표시됩니다. 버튼을 누르면 지금까지 계산한 최선수로 즉시 착수하며, 장고가 누적되면 배너 표시 시간이 자동으로 10초에서 5초로 단축됩니다.</p>
+      </div>
+
+      <div class="qa">
+        <strong>Q. 흑돌에 빨간 X 표시가 뜨고 돌을 놓을 수 없어요.</strong>
+        <p>정통 <strong>렌주룰</strong>이 적용된 상태입니다. 렌주룰에서는 선공인 흑돌에 3-3, 4-4, 장목(6목 이상) 금수가 적용되며 정확히 5목으로만 승리할 수 있습니다. 금수 없이 즐기고 싶으시면 홈 화면의 <em>룰 설정</em>에서 <strong>자유룰</strong>로 변경해 주세요.</p>
+      </div>
+
+      <div class="qa">
+        <strong>Q. 근거리 2인 대전에서 주변 방이 보이지 않거나 연결이 안 돼요.</strong>
+        <ul>
+          <li>두 기기가 같은 Wi-Fi 또는 한쪽 기기의 개인용 핫스팟에 연결되어 있는지 확인해 주세요.</li>
+          <li>iOS 기기라면 <em>설정 &gt; 오목 &gt; 로컬 네트워크</em> 권한이 허용되어 있는지 확인해 주세요.</li>
+          <li>자동 검색이 지연될 경우 방장 화면에 표시된 <strong>직접 연결 주소(IP:포트)</strong>를 게스트 화면 하단에 입력해 바로 연결할 수 있습니다.</li>
+        </ul>
+      </div>
+
+      <div class="qa">
+        <strong>Q. 홈 화면 사용 가이드를 다시 보고 싶어요.</strong>
+        <p>홈 화면 좌상단의 <strong>물음표(?)</strong> 아이콘을 누르면 주요 기능 안내 코치마크를 언제든 다시 볼 수 있습니다.</p>
+      </div>
+
+      <h3>문의하기</h3>
+      <div class="contact-box">
+        <div><strong>지원 이메일:</strong> <a class="link" href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a></div>
+        <div style="margin-top:4px;color:var(--ink-muted);">문의 시 기기 모델, iOS 버전, 앱 버전(1.0.2)을 함께 적어 주시면 더 빠르게 확인해 드릴 수 있습니다.</div>
+      </div>
+    </section>
+
+    <section id="en" class="card">
+      <h2>English Support</h2>
+      <p style="margin-top:0;color:var(--ink-muted);font-size:14.5px;">
+        Thank you for playing <strong>Omok - Offline AI &amp; 2P</strong>. If you encounter any issues, bugs, or have suggestions, please reach out via email below.
+      </p>
+
+      <h3>Frequently Asked Questions (FAQ)</h3>
+
+      <div class="qa">
+        <strong>Q. Can I play completely offline or in Airplane Mode?</strong>
+        <p>Yes. All 4 AI tiers (Beginner through VCF Expert), Local 2P pass-and-play, Match History, and Move-by-Move Replay work 100% offline with no login or external server.</p>
+      </div>
+
+      <div class="qa">
+        <strong>Q. How many match records are kept, and can I save favorite replays permanently?</strong>
+        <p>Tap <strong>History</strong> in the top-right corner of the home screen to view up to 20 recent <strong>vs AI</strong> games and 20 recent <strong>2-Player</strong> games (Local &amp; Nearby). Tap the bookmark icon on any match to copy it to the <strong>Saved</strong> tab, where it stays permanently until you delete it manually.</p>
+      </div>
+
+      <div class="qa">
+        <strong>Q. Can I replay a game and continue playing from a specific move?</strong>
+        <p>Yes. In any AI replay (from Match History or right after a match), scrub to any non-final move and tap <strong>Rematch from Here</strong> to practice against the AI from that exact board position. Practice rematches are unranked and do not affect your stats or match history.</p>
+      </div>
+
+      <div class="qa">
+        <strong>Q. Can I make the AI move immediately when it thinks deeply?</strong>
+        <p>When the AI searches deeply, a <strong>Move Now</strong> banner appears above the board so you can commit the best move found so far immediately. The trigger delay adapts automatically from 10s down to 5s after repeated long turns.</p>
+      </div>
+
+      <div class="qa">
+        <strong>Q. Why are red X markers blocking certain moves for Black?</strong>
+        <p><strong>Renju</strong> rules are active by default, where Black is restricted from 3-3, 4-4, and overline (6+ stones) moves and must win with an exact 5-in-a-row. To play without restrictions, open <em>Match Rules</em> on the home screen and switch to <strong>Freestyle</strong>.</p>
+      </div>
+
+      <div class="qa">
+        <strong>Q. Nearby 2P room is not appearing or fails to connect.</strong>
+        <ul>
+          <li>Make sure both devices are connected to the same Wi-Fi network or one device's Personal Hotspot.</li>
+          <li>On iOS, verify that <em>Settings &gt; Omok &gt; Local Network</em> permission is enabled.</li>
+          <li>If auto-discovery is slow on a restricted network, enter the <strong>Direct Address (IP:Port)</strong> shown on the Host screen into the manual connection form on the Guest device.</li>
+        </ul>
+      </div>
+
+      <div class="qa">
+        <strong>Q. How can I view the home screen quick guide again?</strong>
+        <p>Tap the <strong>?</strong> icon in the top-left corner of the home screen at any time to replay the interactive coach mark guide.</p>
+      </div>
+
+      <h3>Contact</h3>
+      <div class="contact-box">
+        <div><strong>Support Email:</strong> <a class="link" href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a></div>
+        <div style="margin-top:4px;color:var(--ink-muted);">Including your device model, iOS version, and app version (1.0.2) helps us resolve issues faster.</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>개인정보 처리방침 / Privacy Policy</h2>
+      <p style="margin:0;color:var(--ink-muted);font-size:14.5px;">
+        대국 기록과 설정은 기기 내부에만 저장되며, 광고 제공을 위해 Google AdMob SDK가 사용됩니다. 자세한 내용은
+        <a class="link" href="/privacy_policy.html">개인정보 처리방침 (Privacy Policy)</a>에서 확인하실 수 있습니다.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Beom. All rights reserved.
+    </footer>
   </div>
-
-  <script>
-    function setLang(lang) {
-      document.body.classList.toggle('en', lang === 'en');
-      document.documentElement.lang = lang;
-      document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
-      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-    }
-    if (navigator.language && !navigator.language.toLowerCase().startsWith('ko')) {
-      setLang('en');
-    }
-  </script>
 </body>
 </html>
