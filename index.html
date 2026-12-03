@@ -94,14 +94,56 @@
       justify-content: space-between;
       box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
     }
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
     .app-tag {
       display: inline-block;
       font-size: 12px;
       font-weight: 800;
       padding: 4px 10px;
       border-radius: 999px;
-      margin-bottom: 12px;
       letter-spacing: 0.01em;
+    }
+    .platform-badges {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .platform-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    .platform-badge.ios {
+      background: #f3f5f9;
+      color: #18202c;
+    }
+    .platform-badge.android {
+      background: #edf8f0;
+      border-color: #cdebd5;
+      color: #2da44e;
+    }
+    .platform-badge svg {
+      display: block;
+      fill: currentColor;
+    }
+    .platform-badge.ios svg {
+      width: 14px;
+      height: 14px;
+    }
+    .platform-badge.android svg {
+      width: 16px;
+      height: 16px;
     }
     .tag-apple { background: var(--apple-soft); color: var(--apple-text); }
     .tag-omok { background: var(--omok-soft); color: var(--omok-text); }
@@ -181,6 +223,16 @@
   </style>
 </head>
 <body>
+  <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden;">
+    <defs>
+      <symbol id="icon-ios" viewBox="0 0 24 24">
+        <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1 2.97 1.08.08 2.16-.54 2.82-1.34z" />
+      </symbol>
+      <symbol id="icon-android" viewBox="0 0 24 24">
+        <path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.463 11.463 0 0 0-8.94 0L5.65 5.67c-.19-.29-.55-.38-.84-.22-.3.16-.42.54-.26.85L6.4 9.48C3.3 11.25 1.28 14.44 1 18h22c-.28-3.56-2.3-6.75-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z" />
+      </symbol>
+    </defs>
+  </svg>
   <div class="container">
     <header class="header">
       <div class="brand">
@@ -197,11 +249,21 @@
     <main class="grid">
       <section class="app-card">
         <div>
-          <span class="app-tag tag-apple">Puzzle · Arcade</span>
+          <div class="card-meta">
+            <span class="app-tag tag-apple">Puzzle · Arcade</span>
+            <div class="platform-badges" aria-label="Supported platforms: Android, iOS">
+              <span class="platform-badge android" title="Android" aria-label="Android">
+                <svg aria-hidden="true"><use href="#icon-android" /></svg>
+              </span>
+              <span class="platform-badge ios" title="iOS" aria-label="iOS">
+                <svg aria-hidden="true"><use href="#icon-ios" /></svg>
+              </span>
+            </div>
+          </div>
           <h2 data-lang="ko">천하제일 사과게임</h2>
           <h2 data-lang="en">Supreme Apple 10</h2>
-          <p data-lang="ko">합이 10이 되는 사과를 드래그해 지우는 17x10 가로 숫자 퍼즐 게임. 클래식, Game Center 랭크, 연습 모드를 지원합니다.</p>
-          <p data-lang="en">A fast-paced 17x10 landscape number puzzle where you drag apples totaling 10. Features Classic, Game Center Ranked, and Practice modes.</p>
+          <p data-lang="ko">합이 10이 되는 사과를 드래그해 지우는 가로(17x10)·세로(10x17) 숫자 퍼즐 게임. 클래식, 글로벌 랭크(Game Center / Play Games), 연습 모드를 지원합니다.</p>
+          <p data-lang="en">A fast-paced number puzzle in 17x10 landscape and 10x17 portrait modes where you drag apples totaling 10. Features Classic, Ranked (Game Center &amp; Play Games), and Practice modes.</p>
         </div>
         <div class="actions">
           <a class="btn btn-apple" href="./apple/support.html" data-lang="ko">고객 지원 (FAQ)</a>
@@ -213,7 +275,14 @@
 
       <section class="app-card">
         <div>
-          <span class="app-tag tag-omok">Board · Offline</span>
+          <div class="card-meta">
+            <span class="app-tag tag-omok">Board · Offline</span>
+            <div class="platform-badges" aria-label="Supported platforms: iOS">
+              <span class="platform-badge ios" title="iOS" aria-label="iOS">
+                <svg aria-hidden="true"><use href="#icon-ios" /></svg>
+              </span>
+            </div>
+          </div>
           <h2 data-lang="ko">오목 - 오프라인 AI &amp; 2인 대전</h2>
           <h2 data-lang="en">Omok - Offline AI &amp; 2P</h2>
           <p data-lang="ko">초급부터 전문가 VCF AI, 정통 렌주룰·자유룰, 같은 Wi-Fi/핫스팟 근거리 2인 대전을 지원하는 오프라인 오목 앱입니다.</p>
@@ -229,7 +298,14 @@
 
       <section class="app-card">
         <div>
-          <span class="app-tag tag-arrow">Puzzle · Offline</span>
+          <div class="card-meta">
+            <span class="app-tag tag-arrow">Puzzle · Offline</span>
+            <div class="platform-badges" aria-label="Supported platforms: iOS">
+              <span class="platform-badge ios" title="iOS" aria-label="iOS">
+                <svg aria-hidden="true"><use href="#icon-ios" /></svg>
+              </span>
+            </div>
+          </div>
           <h2>Arrow Out: Shape Puzzle</h2>
           <p data-lang="ko">화살표의 탈출 경로를 찾아 보드를 비우는 오프라인 두뇌 퍼즐 게임. 자유로운 확대/이동과 자동 저장을 지원합니다.</p>
           <p data-lang="en">A clean offline logic puzzle where you clear blocked arrows in the right order, with smooth pinch-zoom and automatic local progress saving.</p>
@@ -244,7 +320,14 @@
 
       <section class="app-card">
         <div>
-          <span class="app-tag tag-chess">Board · Offline</span>
+          <div class="card-meta">
+            <span class="app-tag tag-chess">Board · Offline</span>
+            <div class="platform-badges" aria-label="Supported platforms: iOS">
+              <span class="platform-badge ios" title="iOS" aria-label="iOS">
+                <svg aria-hidden="true"><use href="#icon-ios" /></svg>
+              </span>
+            </div>
+          </div>
           <h2 data-lang="ko">체스 - 오프라인 AI &amp; 2인 대전</h2>
           <h2 data-lang="en">Chess - Offline AI &amp; 2P</h2>
           <p data-lang="ko">4단계 AI 대전, FIDE 정식 규칙, 체스 시계, 기보 복기 및 같은 Wi-Fi/핫스팟 근거리 2인 대전을 지원하는 오프라인 체스 앱입니다.</p>
