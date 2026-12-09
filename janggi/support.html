@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>클래식 장기 (Classic Janggi) — 고객 지원 | App Support</title>
+  <style>
+    :root {
+      --bg: #f4f6f1;
+      --card: #fcfdfb;
+      --border: #d4dfd7;
+      --accent: #1c523f;
+      --accent-dark: #133a2c;
+      --ink: #18241f;
+      --muted: #4b5d54;
+      --soft: #e6ece7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Helvetica Neue", sans-serif;
+      background: linear-gradient(145deg, #f4f6f1 0%, #e7efe9 100%);
+      color: var(--ink);
+      line-height: 1.68;
+      padding: 28px 16px 64px;
+      min-height: 100vh;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .back-nav {
+      margin-bottom: 12px;
+      font-size: 13.5px;
+    }
+    .back-nav a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .back-nav a:hover { text-decoration: underline; }
+    .card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 26px;
+      box-shadow: 0 10px 26px rgba(19, 58, 44, 0.08);
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    h1 {
+      margin: 0 0 4px;
+      font-size: 26px;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--soft);
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 6px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    h2 {
+      margin-top: 26px;
+      margin-bottom: 10px;
+      font-size: 18px;
+      color: var(--accent);
+      border-bottom: 2px solid #dde7df;
+      padding-bottom: 6px;
+    }
+    .faq-item {
+      background: #ffffff;
+      border: 1.5px solid #dce6de;
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+    }
+    .faq-q {
+      font-weight: 800;
+      margin-bottom: 5px;
+      color: var(--ink);
+    }
+    .faq-a, .faq-item li {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+    .faq-item ul {
+      margin: 6px 0 0;
+      padding-left: 18px;
+    }
+    .faq-item li { margin-bottom: 5px; }
+    .contact-box {
+      background: var(--soft);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-top: 14px;
+      color: var(--muted);
+    }
+    .privacy-note {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+    a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1.5px solid #dce6de;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="ko"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="back-nav">
+      <a href="/" data-lang="ko">&larr; 전체 게임 (Beom Games)</a>
+      <a href="/" data-lang="en">&larr; All Games (Beom Games)</a>
+    </nav>
+    <div class="card">
+      <div class="top-bar">
+        <div>
+          <h1 data-lang="ko">클래식 장기 &middot; Classic Janggi</h1>
+          <h1 data-lang="en">Classic Janggi &middot; Korean Chess</h1>
+          <p class="subtitle" data-lang="ko">오프라인 AI &amp; 2인 대전 고객 지원 페이지 (iOS &amp; Android, v1.0.0)</p>
+          <p class="subtitle" data-lang="en">Offline AI &amp; 2-Player App Support &amp; FAQ (iOS &amp; Android, v1.0.0)</p>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button id="btn-ko" class="lang-btn active" onclick="setLang('ko')">한국어</button>
+          <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+        </div>
+      </div>
+
+      <div data-lang="ko">
+        <p><strong>클래식 장기 (Classic Janggi)</strong>를 이용해 주셔서 감사합니다. 앱 사용 중 불편 사항, 버그 제보, 개선 의견이 있으시면 언제든지 아래 이메일로 문의해 주세요.</p>
+
+        <h2>자주 묻는 질문 (FAQ)</h2>
+        <div class="faq-item">
+          <div class="faq-q">Q. 인터넷 없이 비행기 모드에서도 플레이할 수 있나요?</div>
+          <p class="faq-a">네. 4단계 오프라인 AI(초급·중급·고급·전문가), 로컬 2인 대전, 대전 기록 및 기보 복기 기능은 100% 오프라인으로 동작하며 로그인이나 외부 서버가 필요하지 않습니다.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. 정통 한국 장기 룰(상마 차림, 빅장, 점수제)은 어떻게 적용되나요?</div>
+          <ul>
+            <li><strong>상마 차림 4종:</strong> 마상마상(안상), 상마상마(바깥상), 상마마상(왼상), 마상상마(오른상)를 플레이어와 AI 각각 자유롭게 선택할 수 있습니다.</li>
+            <li><strong>기물 점수제:</strong> 차 13점, 포 7점, 마 5점, 상 3점, 사 3점, 졸·병 2점이며, 후공인 한(漢)에 덤 1.5점이 기본 적용됩니다.</li>
+            <li><strong>빅장(면장) &amp; 한수 쉬기:</strong> 기본값은 빅장 허용(한국 장기 표준)이며, 홈 화면의 <em>대국 설정</em>에서 빅장 규칙, 수당 제한시간, 무르기 횟수, 2단계 착수 확인을 원하는 대로 변경할 수 있습니다.</li>
+          </ul>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. 전문가 AI가 깊게 생각할 때 바로 두게 할 수 있나요?</div>
+          <p class="faq-a">AI가 깊이 수읽기 중 일정 시간이 지나면 보드 상단에 <strong>바로 두기</strong> 배너가 나타납니다. 버튼을 누르면 지금까지 탐색한 최선수로 즉시 착수하며, 장고가 누적되면 배너 표시 시간이 10초에서 5초로 자동 단축됩니다.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. 대전 기록과 복기, 연습 재대국은 어떻게 사용하나요?</div>
+          <p class="faq-a">홈 화면 우상단의 <strong>기록</strong> 버튼에서 <strong>AI 대전</strong>과 <strong>2인 대전</strong> 각각의 최근 20판이 자동 저장되며, 북마크한 기보는 <strong>저장됨</strong> 탭에 영구 보관됩니다. AI 기보 복기 중 원하는 수순으로 이동해 <strong>현재 상태에서 재대국</strong>을 누르면 전적에 영향 없는 연습 대국을 이어갈 수 있습니다.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. 근거리 2인 대전에서 주변 방이 보이지 않거나 연결이 안 돼요.</div>
+          <ul>
+            <li>두 기기가 같은 Wi-Fi 또는 한쪽 기기의 개인용 핫스팟에 연결되어 있는지 확인해 주세요.</li>
+            <li>iOS 기기라면 <em>설정 &gt; 클래식 장기 &gt; 로컬 네트워크</em> 권한이 허용되어 있는지 확인해 주세요.</li>
+            <li>공용 Wi-Fi 등에서 자동 탐색이 지연될 경우 방장 화면의 <strong>직접 연결 주소(IP:포트)</strong>를 게스트 화면에 입력해 바로 연결할 수 있습니다.</li>
+          </ul>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. 홈 화면 사용 가이드를 다시 보고 싶어요.</div>
+          <p class="faq-a">홈 화면 좌상단의 <strong>물음표(?)</strong> 버튼을 누르면 주요 기능 스포트라이트 가이드를 언제든 다시 볼 수 있습니다.</p>
+        </div>
+
+        <h2>문의하기</h2>
+        <div class="contact-box">
+          <strong>지원 이메일:</strong> <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a><br />
+          <small>문의 시 기기 모델, OS(iOS/Android) 버전, 앱 버전(1.0.0)을 함께 적어 주시면 더 빠르게 확인해 드릴 수 있습니다.</small>
+        </div>
+
+        <h2>개인정보 및 약관</h2>
+        <p class="privacy-note">대국 기록과 설정은 기기 내부에만 저장되며, 무료 운영과 안정성 향상을 위해 Google AdMob 및 Firebase Crashlytics가 사용됩니다. 자세한 내용은 <a href="/janggi/privacy_policy.html">개인정보 처리방침</a>과 <a href="/janggi/terms.html">서비스 이용약관</a>에서 확인하실 수 있습니다.</p>
+
+        <div class="footer">
+          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <div class="footer-links">
+            <a href="/janggi/privacy_policy.html">개인정보 처리방침</a>
+            <a href="/janggi/terms.html">서비스 이용약관</a>
+          </div>
+        </div>
+      </div>
+
+      <div data-lang="en">
+        <p>Thank you for playing <strong>Classic Janggi</strong>. If you encounter any issues, bugs, or have suggestions, please reach out via email below.</p>
+
+        <h2>Frequently Asked Questions (FAQ)</h2>
+        <div class="faq-item">
+          <div class="faq-q">Q. Can I play completely offline or in Airplane Mode?</div>
+          <p class="faq-a">Yes. All 4 AI levels (Beginner, Intermediate, Advanced, Expert), Local 2-Player pass-and-play, Match History, and Move-by-Move Replay work 100% offline with no sign-in or external server required.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. Which Korean Janggi rules are supported?</div>
+          <ul>
+            <li><strong>4 Standard Formations:</strong> Freely choose Inner Elephant, Outer Elephant, Left Elephant, or Right Elephant for both Player and AI.</li>
+            <li><strong>Official Piece Scoring:</strong> Chariot 13, Cannon 7, Horse 5, Elephant 3, Guard 3, Soldier 2, plus standard +1.5 komi for Han (second player).</li>
+            <li><strong>Bikjang &amp; Pass:</strong> Bikjang (facing kings draw) is enabled by default following Korean Janggi rules and can be customized along with turn timers, undo limits, and 2-step move confirmation in <em>Match Settings</em>.</li>
+          </ul>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. Can I make the Expert AI move immediately during a deep search?</div>
+          <p class="faq-a">When the AI thinks deeply, a <strong>Move Now</strong> banner appears above the board so you can play the best move found so far immediately. Its trigger time adapts automatically from 10s down to 5s after repeated long turns.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. How do Match History, Replay, and Practice Rematch work?</div>
+          <p class="faq-a">Tap <strong>History</strong> on the home screen to view up to 20 recent <strong>vs AI</strong> and 20 recent <strong>2-Player</strong> games. Bookmark any match to store it permanently in the <strong>Saved</strong> tab. In any AI replay, scrub to any move and tap <strong>Rematch from Here</strong> to practice unranked from that exact position.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. Nearby 2P room is not showing up or cannot connect.</div>
+          <ul>
+            <li>Ensure both devices are connected to the same Wi-Fi network or one device's Personal Hotspot.</li>
+            <li>On iOS, verify that <em>Settings &gt; Classic Janggi &gt; Local Network</em> permission is allowed.</li>
+            <li>If auto-discovery is slow on a restricted router, enter the <strong>Direct Address (IP:Port)</strong> displayed on the Host screen into the Guest screen to connect directly.</li>
+          </ul>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. How can I replay the home screen quick guide?</div>
+          <p class="faq-a">Tap the <strong>?</strong> button in the top-left corner of the home screen at any time to view the interactive 4-step spotlight guide again.</p>
+        </div>
+
+        <h2>Contact</h2>
+        <div class="contact-box">
+          <strong>Support Email:</strong> <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a><br />
+          <small>Including your device model, OS version (iOS/Android), and app version (1.0.0) helps us resolve issues faster.</small>
+        </div>
+
+        <h2>Privacy &amp; Terms</h2>
+        <p class="privacy-note">Match records and preferences are stored locally on your device. Google AdMob and Firebase Crashlytics are used to keep the app free and stable. See our <a href="/janggi/privacy_policy.html">Privacy Policy</a> and <a href="/janggi/terms.html">Terms of Service</a> for full details.</p>
+
+        <div class="footer">
+          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <div class="footer-links">
+            <a href="/janggi/privacy_policy.html">Privacy Policy</a>
+            <a href="/janggi/terms.html">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('en', lang === 'en');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    if (navigator.language && !navigator.language.toLowerCase().startsWith('ko')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>

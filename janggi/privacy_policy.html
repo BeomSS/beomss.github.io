@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>클래식 장기 (Classic Janggi) — 개인정보 처리방침 | Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f4f6f1;
+      --card: #fcfdfb;
+      --border: #d4dfd7;
+      --accent: #1c523f;
+      --ink: #18241f;
+      --muted: #4b5d54;
+      --soft: #e6ece7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Helvetica Neue", sans-serif;
+      background: linear-gradient(145deg, #f4f6f1 0%, #e7efe9 100%);
+      color: var(--ink);
+      line-height: 1.72;
+      padding: 28px 16px 64px;
+      min-height: 100vh;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .back-nav {
+      margin-bottom: 12px;
+      font-size: 13.5px;
+    }
+    .back-nav a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .back-nav a:hover { text-decoration: underline; }
+    .card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 26px;
+      box-shadow: 0 10px 26px rgba(19, 58, 44, 0.08);
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 25px;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+    .updated { font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--soft);
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 6px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+    .lang-btn.active { background: var(--accent); color: #ffffff; }
+    h2 {
+      margin-top: 24px;
+      margin-bottom: 8px;
+      font-size: 17px;
+      color: var(--accent);
+      border-bottom: 2px solid #dde7df;
+      padding-bottom: 5px;
+    }
+    p, li { color: var(--muted); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1.5px solid #dce6de;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="ko"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="back-nav">
+      <a href="/" data-lang="ko">&larr; 전체 게임 (Beom Games)</a>
+      <a href="/" data-lang="en">&larr; All Games (Beom Games)</a>
+    </nav>
+    <div class="card">
+      <div class="top-bar">
+        <h1 data-lang="ko">개인정보 처리방침</h1>
+        <h1 data-lang="en">Privacy Policy</h1>
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button id="btn-ko" class="lang-btn active" onclick="setLang('ko')">한국어</button>
+          <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+        </div>
+      </div>
+
+      <div data-lang="ko">
+        <div class="updated">최종 시행일: 2026년 12월 10일 | 대상 플랫폼: iOS &amp; Android | 앱 이름: 클래식 장기 (Classic Janggi)</div>
+
+        <h2>1. 개인정보의 수집 및 로컬 보관</h2>
+        <p>본 앱(클래식 장기)의 개발자는 사용자의 이름, 이메일, 전화번호 등 개인을 직접 식별할 수 있는 정보를 자체 서버에 수집하거나 저장하지 않습니다.</p>
+        <ul>
+          <li>회원가입, 로그인, 계정 연동 기능이 없습니다.</li>
+          <li>게임 설정, 차림 및 룰 선택, 난이도별 전적, 진행 중인 이어하기 대국, 최근 대전 기록(카테고리별 최대 20판) 및 북마크 저장 기보는 오직 사용자의 기기 내부(로컬 저장소)에만 보관됩니다.</li>
+        </ul>
+
+        <h2>2. 제3자 광고 SDK (Google AdMob), ATT 및 광고 ID</h2>
+        <p>본 앱은 무료 서비스 운영을 위해 제3자 광고 플랫폼인 <strong>Google AdMob</strong>을 사용합니다. 실제 대국 진행 중에는 배너가 노출되지 않으며, 메인·대전 기록·복기·결과 화면 하단 및 게임 완료 시(세션당 최대 1회) 광고가 표시됩니다.</p>
+        <ul>
+          <li>Google AdMob은 광고 제공, 성과 측정, 애널리틱스 및 부정 클릭 방지를 위해 기기 식별자(iOS IDFA, Android 광고 ID 등), 대략적인 위치(IP 기반), 앱·광고 상호작용 및 진단 데이터를 처리할 수 있습니다.</li>
+          <li>iOS 기기에서는 <strong>앱 추적 투명성(ATT)</strong> 권한을 요청합니다. 추적을 거부하더라도 앱의 모든 장기 기능을 동일하게 이용할 수 있으며, 이 경우 비맞춤형 광고가 표시됩니다. 권한은 iOS <em>설정 &gt; 개인정보 보호 및 보안 &gt; 추적</em>에서 언제든 변경할 수 있습니다.</li>
+          <li>Android 기기에서는 <em>설정 &gt; Google &gt; 광고</em>에서 광고 ID 재설정 또는 삭제를 통해 맞춤 광고를 제어할 수 있습니다.</li>
+          <li>자세한 데이터 처리 방식은 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 개인정보 처리방침</a>을 참고해 주세요.</li>
+        </ul>
+
+        <h2>3. 충돌 진단 도구 (Firebase Crashlytics)</h2>
+        <p>본 앱은 오류 수정과 안정성 향상을 위해 Google의 <strong>Firebase Crashlytics</strong>를 사용합니다. (Firebase Analytics는 비활성화되어 있습니다.)</p>
+        <ul>
+          <li>앱 비정상 종료 시 충돌 로그(스택 트레이스), 기기 모델, OS 버전, 앱 버전 등 익명 진단 정보가 수집될 수 있습니다.</li>
+          <li>이 정보는 오직 버그 수정과 안정성 개선 목적으로만 사용되며, 사용자의 신원과 연결되거나 광고 추적에 사용되지 않습니다.</li>
+        </ul>
+
+        <h2>4. 로컬 네트워크 권한 안내 (근거리 2인 대전)</h2>
+        <p>본 앱은 선택 기능인 <strong>근거리 2인 대전</strong>을 제공하기 위해 로컬 네트워크(Wi-Fi 및 개인용 핫스팟) 접근 권한을 요청할 수 있습니다.</p>
+        <ul>
+          <li>이 권한은 같은 네트워크에 연결된 주변 기기를 검색(Bonjour/mDNS, <code>_janggi._tcp</code>)하고 두 기기 간 대국 데이터(차림, 착수 좌표, 무르기 등)를 로컬 WebSocket으로 직접 송수신하는 용도로만 사용됩니다.</li>
+          <li>해당 대국 통신은 로컬 네트워크 내부에서만 이루어지며 외부 서버로 전송되지 않습니다.</li>
+        </ul>
+
+        <h2>5. 아동의 개인정보 보호</h2>
+        <p>본 앱은 만 13세 미만(대한민국 기준 만 14세 미만) 아동을 대상으로 하지 않으며, 개발자는 아동의 개인정보를 고의로 수집하거나 저장하지 않습니다.</p>
+
+        <h2>6. 개인정보 처리방침의 변경</h2>
+        <p>본 방침의 내용이 변경되는 경우 앱 업데이트 또는 본 페이지를 통해 공지합니다.</p>
+
+        <h2>7. 문의처</h2>
+        <p>개인정보 처리방침에 관한 문의는 아래 이메일로 연락해 주세요.<br />
+        <strong>이메일:</strong> <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a></p>
+
+        <div class="footer">
+          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <div class="footer-links">
+            <a href="/janggi/support.html">고객 지원 페이지</a>
+            <a href="/janggi/terms.html">서비스 이용약관</a>
+          </div>
+        </div>
+      </div>
+
+      <div data-lang="en">
+        <div class="updated">Effective Date: December 10, 2026 | Platforms: iOS &amp; Android | App: Classic Janggi</div>
+
+        <h2>1. Local Storage &amp; Direct Collection</h2>
+        <p>The developer of <strong>Classic Janggi</strong> does <strong>not</strong> collect or store personally identifiable information (such as your name, email, or phone number) on any external server.</p>
+        <ul>
+          <li>No account registration or sign-in is required.</li>
+          <li>Game preferences, formation and rule choices, AI win/loss statistics, unfinished resume games, recent match history (up to 20 games per category), and bookmarked replays are stored solely on your device.</li>
+        </ul>
+
+        <h2>2. Third-Party Advertising (Google AdMob), ATT &amp; Advertising ID</h2>
+        <p>Classic Janggi uses <strong>Google AdMob</strong> to display compact banners on non-gameplay screens (Home, Match History, Replay, Result) and at most one interstitial ad per session after a completed game so the app remains free.</p>
+        <ul>
+          <li>Google AdMob may collect and process device identifiers (iOS IDFA when permitted, Android Advertising ID), coarse IP-based location, app/ad interaction data, and diagnostic information for ad delivery, analytics, and fraud prevention.</li>
+          <li>On iOS, you will see Apple's <strong>App Tracking Transparency (ATT)</strong> prompt. If you choose not to allow tracking, you can still use every feature of Classic Janggi with non-personalized ads. You can change this anytime in iOS <em>Settings &gt; Privacy &amp; Security &gt; Tracking</em>.</li>
+          <li>On Android, you can reset or delete your Advertising ID in <em>Settings &gt; Google &gt; Ads</em>.</li>
+          <li>For more details on how Google handles data, please review the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</li>
+        </ul>
+
+        <h2>3. Crash Diagnostics (Firebase Crashlytics)</h2>
+        <p>Classic Janggi uses Google's <strong>Firebase Crashlytics</strong> to monitor app stability and diagnose unexpected crashes (Firebase Analytics is disabled).</p>
+        <ul>
+          <li>When a crash occurs, anonymized diagnostic information such as crash logs, device model, OS version, and app version may be collected.</li>
+          <li>This data is used solely to fix bugs and improve app reliability. It is not linked to your personal identity and is not used for advertising tracking.</li>
+        </ul>
+
+        <h2>4. Local Network Permission (Nearby 2P)</h2>
+        <p>Classic Janggi requests optional Local Network access solely to support <strong>Nearby 2-Player</strong> peer-to-peer matches over the same Wi-Fi network or Personal Hotspot via Bonjour/mDNS (<code>_janggi._tcp</code>) and direct local WebSocket. Match data never leaves your local network.</p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>Classic Janggi is intended for general audiences aged 13 and older. The developer does not knowingly collect personal information from children under 13 (or the applicable age in your jurisdiction).</p>
+
+        <h2>6. Changes to This Policy</h2>
+        <p>If this policy is updated, changes will be posted on this page and reflected in app updates.</p>
+
+        <h2>7. Contact</h2>
+        <p>If you have any questions regarding this Privacy Policy, please contact:<br />
+        <strong>Email:</strong> <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a></p>
+
+        <div class="footer">
+          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <div class="footer-links">
+            <a href="/janggi/support.html">Support Page</a>
+            <a href="/janggi/terms.html">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('en', lang === 'en');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    if (navigator.language && !navigator.language.toLowerCase().startsWith('ko')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>

@@ -24,6 +24,9 @@
       --chess-accent: #1e3a5f;
       --chess-soft: #e8eef6;
       --chess-text: #1e3a5f;
+      --janggi-accent: #1c523f;
+      --janggi-soft: #e6ece7;
+      --janggi-text: #133a2c;
     }
     * { box-sizing: border-box; }
     body {
@@ -149,6 +152,7 @@
     .tag-omok { background: var(--omok-soft); color: var(--omok-text); }
     .tag-arrow { background: var(--arrow-soft); color: var(--arrow-text); }
     .tag-chess { background: var(--chess-soft); color: var(--chess-text); }
+    .tag-janggi { background: var(--janggi-soft); color: var(--janggi-text); }
     .app-card h2 {
       margin: 0 0 8px;
       font-size: 20px;
@@ -179,6 +183,7 @@
     .btn-omok { background: var(--omok-accent); color: #ffffff; }
     .btn-arrow { background: var(--arrow-accent); color: #ffffff; }
     .btn-chess { background: var(--chess-accent); color: #ffffff; }
+    .btn-janggi { background: var(--janggi-accent); color: #ffffff; }
     .btn-ghost {
       background: #f3f5f9;
       color: var(--text);
@@ -338,6 +343,32 @@
           <a class="btn btn-chess" href="./chess/support.html" data-lang="en">App Support (FAQ)</a>
           <a class="btn btn-ghost" href="./chess/privacy_policy.html" data-lang="ko">개인정보 처리방침</a>
           <a class="btn btn-ghost" href="./chess/privacy_policy.html" data-lang="en">Privacy Policy</a>
+        </div>
+      </section>
+
+      <section class="app-card">
+        <div>
+          <div class="card-meta">
+            <span class="app-tag tag-janggi">Board · Offline</span>
+            <div class="platform-badges" aria-label="Supported platforms: Android, iOS">
+              <span class="platform-badge android" title="Android" aria-label="Android">
+                <svg aria-hidden="true"><use href="#icon-android" /></svg>
+              </span>
+              <span class="platform-badge ios" title="iOS" aria-label="iOS">
+                <svg aria-hidden="true"><use href="#icon-ios" /></svg>
+              </span>
+            </div>
+          </div>
+          <h2 data-lang="ko">클래식 장기 - 오프라인 AI &amp; 2인 대전</h2>
+          <h2 data-lang="en">Classic Janggi - Offline AI &amp; 2P</h2>
+          <p data-lang="ko">4단계 오프라인 AI, 정통 한국 장기 4종 상마 차림·빅장·점수제, 기보 복기 연습 및 같은 Wi-Fi/핫스팟 근거리 2인 대전을 지원하는 클래식 장기 앱입니다.</p>
+          <p data-lang="en">100% offline Korean Chess with 4 AI levels, 4 classic formations, Bikjang &amp; scoring rules, move-by-move replay practice, and local Wi-Fi/Hotspot Nearby 2P.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-janggi" href="/janggi/support.html" data-lang="ko">고객 지원 (FAQ)</a>
+          <a class="btn btn-janggi" href="/janggi/support.html" data-lang="en">App Support (FAQ)</a>
+          <a class="btn btn-ghost" href="/janggi/privacy_policy.html" data-lang="ko">개인정보 처리방침</a>
+          <a class="btn btn-ghost" href="/janggi/privacy_policy.html" data-lang="en">Privacy Policy</a>
         </div>
       </section>
     </main>
