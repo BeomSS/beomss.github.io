@@ -122,8 +122,8 @@
 <body>
   <div class="container">
     <nav class="back-nav">
-      <a href="../index.html" data-lang="ko">&larr; 전체 게임 (Beom Games)</a>
-      <a href="../index.html" data-lang="en">&larr; All Games (Beom Games)</a>
+      <a href="/" data-lang="ko">&larr; 전체 게임 (Beom Games)</a>
+      <a href="/" data-lang="en">&larr; All Games (Beom Games)</a>
     </nav>
     <main class="card">
       <div class="top-bar">
@@ -136,23 +136,25 @@
       </div>
 
       <div data-lang="ko">
-        <p class="meta">앱 이름: Arrow Out: Shape Puzzle &middot; 최종 업데이트: 2026-12-01</p>
+        <p class="meta">앱 이름: Arrow Out: Shape Puzzle &middot; 플랫폼: iOS &amp; Android &middot; 최종 업데이트: 2026-12-10</p>
 
         <h2>1. 개발자가 직접 수집하는 개인정보</h2>
         <p><strong>Arrow Out: Shape Puzzle</strong>(이하 "앱")은 회원가입·로그인 기능을 제공하지 않으며, 개발자는 사용자의 이름, 이메일, 연락처 등 개인 식별 정보를 자체 서버로 직접 수집·저장하지 않습니다.</p>
 
         <h2>2. 기기 내 로컬 저장 데이터</h2>
-        <p>원활한 게임 진행을 위해 현재 스테이지, 진행 중인 보드 상태, 테마(라이트/다크), 사운드 및 햅틱 설정은 사용자 기기 내부(Apple <code>UserDefaults</code>)에만 저장되며 앱 삭제 시 함께 제거됩니다.</p>
+        <p>원활한 게임 진행을 위해 현재 스테이지, 진행 중인 보드 상태, 테마(라이트/다크), 사운드 및 햅틱 설정은 사용자 기기 내부(iOS <code>UserDefaults</code>, Android <code>DataStore</code>)에만 저장되며 앱 삭제 시 함께 제거됩니다.</p>
 
-        <h2>3. 광고 서비스 (Google AdMob) 및 앱 추적 투명성(ATT)</h2>
-        <p>앱은 무료 서비스 운영을 위해 <strong>Google AdMob</strong> 광고 SDK(하단 배너, 전면 광고, 힌트 및 하트 이어하기 보상형 광고)를 사용합니다. Google AdMob은 광고 제공, 빈도 제어, 성과 측정 및 부정 클릭 방지를 위해 기기 정보, 대략적 위치 정보, 광고 상호작용·진단 데이터 및(사용자가 iOS 앱 추적 투명성(ATT) 팝업에서 허용한 경우에 한해) 광고 식별자(IDFA)를 처리할 수 있습니다.</p>
+        <h2>3. 광고 서비스 (Google AdMob) 및 사용자 동의 (ATT / UMP)</h2>
+        <p>앱은 무료 서비스 운영을 위해 <strong>Google AdMob</strong> 광고 SDK(하단 적응형 배너, 제한적 전면 광고, 힌트 및 하트 이어하기 보상형 광고)를 사용합니다. Google AdMob은 광고 제공, 빈도 제어, 성과 측정 및 부정 클릭 방지를 위해 기기 정보, 대략적 위치 정보, 광고 상호작용·진단 데이터 및 플랫폼 광고 식별자(iOS IDFA, Android 광고 ID)를 처리할 수 있습니다.</p>
         <ul>
-          <li>사용자는 iOS <strong>설정 &gt; 개인정보 보호 및 보안 &gt; 추적</strong>에서 언제든 추적 허용을 변경하거나 거부할 수 있으며, 거부해도 앱의 모든 퍼즐을 정상적으로 이용할 수 있습니다.</li>
+          <li><strong>iOS:</strong> 앱 추적 투명성(ATT) 팝업에서 허용한 경우에 한해 IDFA가 활용되며, <strong>설정 &gt; 개인정보 보호 및 보안 &gt; 추적</strong>에서 언제든 변경하거나 거부할 수 있습니다.</li>
+          <li><strong>Android:</strong> 관련 지역(EEA/영국 등)에서는 Google UMP 동의 안내를 제공하며, <strong>설정 &gt; Google &gt; 광고</strong>에서 광고 ID 재설정 또는 삭제를 선택할 수 있습니다.</li>
+          <li>추적 또는 맞춤형 광고를 거부해도 앱의 모든 퍼즐을 정상적으로 이용할 수 있습니다.</li>
           <li>Google 개인정보 처리방침: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
         </ul>
 
-        <h2>4. 오류 진단 및 안정성 분석 (Firebase &amp; Crashlytics)</h2>
-        <p>앱의 비정상 종료(크래시) 원인을 파악하고 안정성 및 품질을 개선하기 위해 Google의 <strong>Firebase</strong> 및 <strong>Firebase Crashlytics</strong>를 사용합니다.</p>
+        <h2>4. 오류 진단 및 안정성 분석 (Firebase Crashlytics &amp; Analytics)</h2>
+        <p>앱의 비정상 종료(크래시) 원인을 파악하고 안정성 및 품질을 개선하기 위해 Google의 <strong>Firebase Crashlytics</strong> 및 <strong>Firebase Analytics</strong>를 사용합니다.</p>
         <ul>
           <li>앱 오류 발생 시 익명화된 충돌 로그(스택 트레이스), 기기 모델, OS 버전, 앱 버전, 오류 시점의 비식별 게임 상태(스테이지 번호·보드 크기·도형 유형 등)가 Google Firebase 서버로 자동 전송될 수 있습니다.</li>
           <li>해당 진단 정보는 오직 버그 수정과 앱 성능·안정성 향상 목적으로만 활용되며, 특정 개인을 식별하지 않습니다.</li>
@@ -160,38 +162,40 @@
         </ul>
 
         <h2>5. 아동의 개인정보 보호</h2>
-        <p>개발자는 아동의 개인 식별 정보를 의도적으로 수집하지 않으며, 제3자 광고·진단 서비스 역시 관련 법령 및 플랫폼 정책을 준수합니다.</p>
+        <p>앱은 만 13세 이상 이용자를 대상으로 하며, 개발자는 아동의 개인 식별 정보를 의도적으로 수집하지 않습니다. 통합된 제3자 SDK 역시 관련 법령 및 플랫폼 정책을 준수합니다.</p>
 
         <h2>6. 문의처</h2>
         <p>개인정보 처리방침과 관련한 문의 사항은 아래 지원 페이지 또는 이메일로 연락해 주세요.<br />
-          지원 페이지: <a href="./support.html">Arrow Out Support</a><br />
+          지원 페이지: <a href="/arrow-out/support.html">Arrow Out Support</a><br />
           이메일: <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a>
         </p>
 
         <div class="footer">
           <span>&copy; 2026 Beom. All rights reserved.</span>
-          <a href="./support.html">고객 지원 페이지</a>
+          <a href="/arrow-out/support.html">고객 지원 페이지</a>
         </div>
       </div>
 
       <div data-lang="en">
-        <p class="meta">App: Arrow Out: Shape Puzzle &middot; Last Updated: December 1, 2026</p>
+        <p class="meta">App: Arrow Out: Shape Puzzle &middot; Platforms: iOS &amp; Android &middot; Last Updated: December 10, 2026</p>
 
         <h2>1. Personal Data Collected by the Developer</h2>
         <p><strong>Arrow Out: Shape Puzzle</strong> ("the App") does not require account registration or login, and the developer does not directly collect or store personally identifiable information on external servers.</p>
 
         <h2>2. Local On-Device Storage</h2>
-        <p>To preserve your gameplay experience, your current level progress, active board session, theme preference (Light/Dark), and sound/haptic settings are stored locally on your device via Apple's <code>UserDefaults</code> and removed when you uninstall the App.</p>
+        <p>To preserve your gameplay experience, your current level progress, active board session, theme preference (Light/Dark), and sound/haptic settings are stored locally on your device (iOS <code>UserDefaults</code>, Android <code>DataStore</code>) and removed when you uninstall the App.</p>
 
-        <h2>3. Advertising (Google AdMob) &amp; App Tracking Transparency (ATT)</h2>
-        <p>To support the free app, we use <strong>Google AdMob</strong> to serve bottom banner ads, interstitial ads, and optional rewarded ads (for hints and continuing with an extra heart). Google AdMob may process device identifiers, coarse location, diagnostics, and ad interaction data for ad delivery, frequency capping, measurement, and fraud prevention. If you grant permission via Apple's App Tracking Transparency (ATT) prompt, the advertising identifier (IDFA) may be used to deliver more relevant ads.</p>
+        <h2>3. Advertising (Google AdMob) &amp; Consent (ATT / UMP)</h2>
+        <p>To support the free app, we use <strong>Google AdMob</strong> to serve bottom adaptive banners, occasional interstitial ads, and optional rewarded ads (for hints and continuing with an extra heart). Google AdMob may process device identifiers, coarse location, diagnostics, and ad interaction data for ad delivery, frequency capping, measurement, and fraud prevention.</p>
         <ul>
-          <li>You can revoke or change tracking permission at any time in iOS <strong>Settings &gt; Privacy &amp; Security &gt; Tracking</strong>. All puzzles remain fully playable even if you decline tracking.</li>
+          <li><strong>iOS:</strong> The advertising identifier (IDFA) is used only if you grant permission via Apple's App Tracking Transparency (ATT) prompt. You can change or revoke permission anytime in <strong>Settings &gt; Privacy &amp; Security &gt; Tracking</strong>.</li>
+          <li><strong>Android:</strong> Where required (such as EEA/UK), Google's User Messaging Platform (UMP) consent form is presented. You can reset or delete your Advertising ID anytime in <strong>Settings &gt; Google &gt; Ads</strong>.</li>
+          <li>All puzzles remain fully playable even if you decline tracking or personalized ads.</li>
           <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
         </ul>
 
-        <h2>4. Crash Reporting &amp; Diagnostics (Firebase &amp; Crashlytics)</h2>
-        <p>We use Google's <strong>Firebase</strong> and <strong>Firebase Crashlytics</strong> to diagnose crashes, improve stability, and measure overall app health.</p>
+        <h2>4. Crash Reporting &amp; Diagnostics (Firebase Crashlytics &amp; Analytics)</h2>
+        <p>We use Google's <strong>Firebase Crashlytics</strong> and <strong>Firebase Analytics</strong> to diagnose crashes, improve stability, and measure overall app health.</p>
         <ul>
           <li>When a crash or diagnostic event occurs, anonymized crash logs (stack traces), device model, OS version, app version, and non-personal gameplay context (such as current level number, grid dimensions, and board type) may be transmitted to Google Firebase.</li>
           <li>This diagnostic data is used solely to fix bugs and improve app stability and does not directly identify you.</li>
@@ -199,14 +203,14 @@
         </ul>
 
         <h2>5. Children's Privacy</h2>
-        <p>We do not knowingly collect personally identifiable information from children, and all integrated third-party SDKs operate in compliance with applicable platform privacy policies.</p>
+        <p>The App is intended for users aged 13 and older. We do not knowingly collect personally identifiable information from children, and all integrated third-party SDKs operate in compliance with applicable platform privacy policies.</p>
 
         <h2>6. Contact</h2>
-        <p>If you have any questions about this Privacy Policy, please visit our <a href="./support.html">Support Page</a> or email us at <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a>.</p>
+        <p>If you have any questions about this Privacy Policy, please visit our <a href="/arrow-out/support.html">Support Page</a> or email us at <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a>.</p>
 
         <div class="footer">
           <span>&copy; 2026 Beom. All rights reserved.</span>
-          <a href="./support.html">Support Page</a>
+          <a href="/arrow-out/support.html">Support Page</a>
         </div>
       </div>
     </main>

@@ -141,7 +141,12 @@
       display: flex;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 10px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
     }
     [data-lang="en"] { display: none; }
     body.en [data-lang="ko"] { display: none; }
@@ -151,16 +156,16 @@
 <body>
   <div class="container">
     <nav class="back-nav">
-      <a href="../index.html" data-lang="ko">&larr; 전체 게임 (Beom Games)</a>
-      <a href="../index.html" data-lang="en">&larr; All Games (Beom Games)</a>
+      <a href="/" data-lang="ko">&larr; 전체 게임 (Beom Games)</a>
+      <a href="/" data-lang="en">&larr; All Games (Beom Games)</a>
     </nav>
     <div class="card">
       <div class="top-bar">
         <div>
           <h1 data-lang="ko">오목 &middot; Omok</h1>
           <h1 data-lang="en">Omok &middot; Offline AI &amp; 2P</h1>
-          <p class="subtitle" data-lang="ko">오프라인 AI &amp; 2인 대전 고객 지원 페이지 (v1.0.2)</p>
-          <p class="subtitle" data-lang="en">App Support &amp; Frequently Asked Questions (v1.0.2)</p>
+          <p class="subtitle" data-lang="ko">오프라인 AI &amp; 2인 대전 고객 지원 페이지 (iOS &amp; Android · v1.0.3)</p>
+          <p class="subtitle" data-lang="en">App Support &amp; Frequently Asked Questions (iOS &amp; Android · v1.0.3)</p>
         </div>
         <div class="lang-switch" role="group" aria-label="Language switch">
           <button id="btn-ko" class="lang-btn active" onclick="setLang('ko')">한국어</button>
@@ -195,7 +200,7 @@
         <div class="faq-item">
           <div class="faq-q">Q. 근거리 2인 대전에서 주변 방이 보이지 않거나 연결이 안 돼요.</div>
           <ul>
-            <li>두 기기가 같은 Wi-Fi 또는 한쪽 기기의 개인용 핫스팟에 연결되어 있는지 확인해 주세요.</li>
+            <li>두 기기가 같은 Wi-Fi 또는 한쪽 기기의 개인용 핫스팟에 연결되어 있는지 확인해 주세요. (iOS·Android 기기 간 크로스 대국도 같은 네트워크에서 가능합니다.)</li>
             <li>iOS 기기라면 <em>설정 &gt; 오목 &gt; 로컬 네트워크</em> 권한이 허용되어 있는지 확인해 주세요.</li>
             <li>자동 검색이 지연될 경우 방장 화면에 표시된 <strong>직접 연결 주소(IP:포트)</strong>를 게스트 화면 하단에 입력해 바로 연결할 수 있습니다.</li>
           </ul>
@@ -208,15 +213,18 @@
         <h2>문의하기</h2>
         <div class="contact-box">
           <strong>지원 이메일:</strong> <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a><br />
-          <small>문의 시 기기 모델, iOS 버전, 앱 버전(1.0.2)을 함께 적어 주시면 더 빠르게 확인해 드릴 수 있습니다.</small>
+          <small>문의 시 기기 모델, OS(iOS/Android) 버전, 앱 버전(1.0.3)을 함께 적어 주시면 더 빠르게 확인해 드릴 수 있습니다.</small>
         </div>
 
-        <h2>개인정보 처리방침</h2>
-        <p class="privacy-note">대국 기록과 설정은 기기 내부에만 저장되며, 광고 제공을 위해 Google AdMob SDK가 사용됩니다. 자세한 내용은 <a href="./privacy_policy.html">개인정보 처리방침</a>에서 확인하실 수 있습니다.</p>
+        <h2>개인정보 처리방침 및 약관</h2>
+        <p class="privacy-note">대국 기록과 설정은 기기 내부에만 저장되며, 광고 제공 및 안정성 진단을 위해 Google AdMob과 Firebase Crashlytics가 사용됩니다. 자세한 내용은 <a href="/omok/privacy_policy.html">개인정보 처리방침</a> 및 <a href="/omok/terms.html">서비스 이용약관</a>에서 확인하실 수 있습니다.</p>
 
         <div class="footer">
           <span>&copy; 2026 Beom. All rights reserved.</span>
-          <a href="./privacy_policy.html">개인정보 처리방침</a>
+          <div class="footer-links">
+            <a href="/omok/privacy_policy.html">개인정보 처리방침</a>
+            <a href="/omok/terms.html">서비스 이용약관</a>
+          </div>
         </div>
       </div>
 
@@ -247,7 +255,7 @@
         <div class="faq-item">
           <div class="faq-q">Q. Nearby 2P room is not appearing or fails to connect.</div>
           <ul>
-            <li>Make sure both devices are connected to the same Wi-Fi network or one device's Personal Hotspot.</li>
+            <li>Make sure both devices are connected to the same Wi-Fi network or one device's Personal Hotspot (works across iOS and Android devices on the same local network).</li>
             <li>On iOS, verify that <em>Settings &gt; Omok &gt; Local Network</em> permission is enabled.</li>
             <li>If auto-discovery is slow on a restricted network, enter the <strong>Direct Address (IP:Port)</strong> shown on the Host screen into the manual connection form on the Guest device.</li>
           </ul>
@@ -260,15 +268,18 @@
         <h2>Contact</h2>
         <div class="contact-box">
           <strong>Support Email:</strong> <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a><br />
-          <small>Including your device model, iOS version, and app version (1.0.2) helps us resolve issues faster.</small>
+          <small>Including your device model, OS (iOS/Android) version, and app version (1.0.3) helps us resolve issues faster.</small>
         </div>
 
-        <h2>Privacy Policy</h2>
-        <p class="privacy-note">Match records and preferences are stored only on your device, and Google AdMob SDK is used to serve ads. For full details, please see our <a href="./privacy_policy.html">Privacy Policy</a>.</p>
+        <h2>Privacy Policy &amp; Terms</h2>
+        <p class="privacy-note">Match records and preferences are stored only on your device, and Google AdMob and Firebase Crashlytics are used for ads and crash diagnostics. For full details, please see our <a href="/omok/privacy_policy.html">Privacy Policy</a> and <a href="/omok/terms.html">Terms of Service</a>.</p>
 
         <div class="footer">
           <span>&copy; 2026 Beom. All rights reserved.</span>
-          <a href="./privacy_policy.html">Privacy Policy</a>
+          <div class="footer-links">
+            <a href="/omok/privacy_policy.html">Privacy Policy</a>
+            <a href="/omok/terms.html">Terms of Service</a>
+          </div>
         </div>
       </div>
     </div>

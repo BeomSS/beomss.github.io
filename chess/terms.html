@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>체스 (Chess) — 서비스 이용약관 | Terms of Service</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --border: #d5dfec;
+      --accent: #1e3a5f;
+      --ink: #0f172a;
+      --muted: #475569;
+      --soft: #eef3f9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Helvetica Neue", sans-serif;
+      background: linear-gradient(145deg, #f4f7fb 0%, #e5ecf4 100%);
+      color: var(--ink);
+      line-height: 1.72;
+      padding: 28px 16px 64px;
+      min-height: 100vh;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .back-nav {
+      margin-bottom: 12px;
+      font-size: 13.5px;
+    }
+    .back-nav a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .back-nav a:hover { text-decoration: underline; }
+    .card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 26px;
+      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.07);
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 25px;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+    .updated {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--soft);
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 6px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    h2 {
+      margin-top: 24px;
+      margin-bottom: 8px;
+      font-size: 17px;
+      color: var(--accent);
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 5px;
+    }
+    p, li { color: var(--muted); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1.5px solid #e2e8f0;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="ko"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="back-nav">
+      <a href="/" data-lang="ko">&larr; 전체 게임 (Beom Games)</a>
+      <a href="/" data-lang="en">&larr; All Games (Beom Games)</a>
+    </nav>
+    <div class="card">
+      <div class="top-bar">
+        <h1 data-lang="ko">서비스 이용약관</h1>
+        <h1 data-lang="en">Terms of Service</h1>
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button id="btn-ko" class="lang-btn active" onclick="setLang('ko')">한국어</button>
+          <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+        </div>
+      </div>
+
+      <div data-lang="ko">
+        <div class="updated">시행일: 2026년 12월 10일 | 대상 플랫폼: iOS &amp; Android | 앱 이름: 체스 (Chess)</div>
+        <p>본 이용약관(이하 "약관")은 개발자 Beom(이하 "개발자")이 제공하는 모바일 보드게임 앱 <strong>체스 - 오프라인 AI &amp; 2인 대전 (Chess)</strong>(이하 "앱")의 이용 조건 및 절차에 관한 사항을 규정합니다. 앱을 설치하거나 이용함으로써 이용자는 본 약관에 동의하는 것으로 간주됩니다.</p>
+
+        <h2>1. 서비스 내용 및 무료 이용</h2>
+        <ul>
+          <li>앱은 오프라인 4단계 AI 대전(초급~전문가), FIDE 정식 체스 규칙 및 피셔 시계, 로컬 2인 대전, 같은 Wi-Fi/핫스팟 기반 근거리 2인 대전, 대전 기록 보관 및 기보 복기·연습 재대국 기능을 무료로 제공합니다.</li>
+          <li>앱은 별도의 회원가입이나 로그인 없이 이용할 수 있습니다.</li>
+          <li>무료 서비스 운영을 위해 앱 내 비대국 화면의 하단 배너 및 제한적 전면 광고(Google AdMob)가 표시될 수 있습니다.</li>
+        </ul>
+
+        <h2>2. 이용자의 의무 및 금지 행위</h2>
+        <ul>
+          <li>이용자는 앱의 바이너리, 리소스, AI 엔진 및 통신 프로토콜을 무단으로 역설계, 변조, 재배포하거나 불법적인 목적으로 이용해서는 안 됩니다.</li>
+          <li>근거리 2인 대전 기능은 이용자가 권한을 가진 로컬 네트워크(Wi-Fi 또는 개인용 핫스팟) 환경에서만 안전하게 이용해야 합니다.</li>
+        </ul>
+
+        <h2>3. 지식재산권</h2>
+        <p>앱에 포함된 소프트웨어 코드, 체스판·기물 그래픽, 오디오 효과음, UI 디자인 및 상표에 관한 모든 지식재산권은 개발자에게 귀속되며, 이용자에게는 개인적·비상업적 용도로 앱을 사용할 수 있는 제한적 권한만 부여됩니다.</p>
+
+        <h2>4. 로컬 데이터 및 면책 사항</h2>
+        <ul>
+          <li>대국 설정, 전적, 이어하기 데이터, 대전 기록 및 저장된 기보는 이용자 기기 내부에만 저장됩니다. 기기 변경, 초기화 또는 앱 삭제 시 로컬 데이터가 소실될 수 있으며, 개발자는 이로 인한 데이터 손실에 대해 책임을 지지 않습니다.</li>
+          <li>앱은 "있는 그대로(AS-IS)" 제공되며, 기기 환경, 로컬 네트워크 제약, 제3자 SDK 또는 플랫폼(Apple/Google) 장애 등 개발자의 합리적 통제를 벗어난 사유로 발생한 문제에 대해 책임을 지지 않습니다.</li>
+        </ul>
+
+        <h2>5. 개인정보 보호</h2>
+        <p>앱의 데이터 처리 및 제3자 SDK(Google AdMob, Firebase Crashlytics)에 관한 상세 내용은 <a href="/chess/privacy_policy.html">개인정보 처리방침</a>을 따릅니다.</p>
+
+        <h2>6. 약관의 변경 및 문의</h2>
+        <p>개발자는 관련 법령 또는 서비스 변경 사항을 반영하기 위해 본 약관을 수정할 수 있으며, 변경된 약관은 본 페이지에 게시한 날부터 효력이 발생합니다.<br />
+        <strong>문의 이메일:</strong> <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a></p>
+
+        <div class="footer">
+          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <div class="footer-links">
+            <a href="/chess/support.html">고객 지원 페이지</a>
+            <a href="/chess/privacy_policy.html">개인정보 처리방침</a>
+          </div>
+        </div>
+      </div>
+
+      <div data-lang="en">
+        <div class="updated">Effective Date: December 10, 2026 | Platforms: iOS &amp; Android | App: Chess</div>
+        <p>These Terms of Service ("Terms") govern your use of the mobile board game application <strong>Chess - Offline AI &amp; 2P</strong> ("the App") provided by Beom ("the Developer"). By downloading or using the App, you agree to be bound by these Terms.</p>
+
+        <h2>1. Service Description &amp; Free Access</h2>
+        <ul>
+          <li>The App provides a free classic 3D Chess board game featuring 4-tier offline AI, full FIDE rules with Fischer clocks, Local 2-Player mode, local Wi-Fi/Hotspot Nearby 2-Player mode, Match History, and Move-by-Move Replay with Practice Rematch.</li>
+          <li>No account registration or login is required to play.</li>
+          <li>To keep the App free, third-party advertisements (compact banners on non-gameplay screens and limited interstitial ads) are served via Google AdMob.</li>
+        </ul>
+
+        <h2>2. Acceptable Use</h2>
+        <ul>
+          <li>You agree not to reverse-engineer, tamper with, redistribute, or misuse the App's binaries, assets, AI engine, or local multiplayer protocol.</li>
+          <li>The Nearby 2-Player feature should only be used on local Wi-Fi or Personal Hotspot networks that you are authorized to access.</li>
+        </ul>
+
+        <h2>3. Intellectual Property</h2>
+        <p>All source code, chessboard and piece artwork, audio effects, interface designs, and branding within the App are owned by the Developer. You are granted a limited, non-exclusive, non-transferable license to use the App for personal, non-commercial entertainment.</p>
+
+        <h2>4. Local Data &amp; Disclaimer</h2>
+        <ul>
+          <li>Match settings, statistics, resume state, match history, and saved replays are stored solely on your device. Uninstalling the App, resetting your device, or changing devices may result in loss of local data, for which the Developer is not liable.</li>
+          <li>The App is provided "AS IS" without warranties of any kind. The Developer is not liable for interruptions caused by local network restrictions, third-party SDKs, platform outages (Apple/Google), or factors beyond reasonable control.</li>
+        </ul>
+
+        <h2>5. Privacy</h2>
+        <p>Your use of the App is also governed by our <a href="/chess/privacy_policy.html">Privacy Policy</a>, which details how Google AdMob, Firebase Crashlytics, and Local Network access operate.</p>
+
+        <h2>6. Changes to Terms &amp; Contact</h2>
+        <p>We may update these Terms from time to time to reflect app updates or legal requirements. Revised Terms take effect upon posting on this page.<br />
+        <strong>Contact Email:</strong> <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a></p>
+
+        <div class="footer">
+          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <div class="footer-links">
+            <a href="/chess/support.html">Support Page</a>
+            <a href="/chess/privacy_policy.html">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('en', lang === 'en');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    if (navigator.language && !navigator.language.toLowerCase().startsWith('ko')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
