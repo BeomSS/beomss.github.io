@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>알까기 (Alkkagi) — 고객 지원 | App Support</title>
+  <style>
+    :root {
+      --bg: #edf6f4;
+      --card: #ffffff;
+      --border: #cde2dd;
+      --accent: #1d7a69;
+      --ink: #111e24;
+      --muted: #4b6166;
+      --soft: #e6f4f1;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Helvetica Neue", sans-serif;
+      background: linear-gradient(145deg, #eef7f5 0%, #e1efec 100%);
+      color: var(--ink);
+      line-height: 1.68;
+      padding: 28px 16px 64px;
+      min-height: 100vh;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .back-nav {
+      margin-bottom: 12px;
+      font-size: 13.5px;
+    }
+    .back-nav a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .back-nav a:hover { text-decoration: underline; }
+    .card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 26px;
+      box-shadow: 0 10px 26px rgba(17, 30, 36, 0.07);
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    h1 {
+      margin: 0 0 4px;
+      font-size: 26px;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--soft);
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 6px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--ink);
+      color: #ffffff;
+    }
+    h2 {
+      margin-top: 26px;
+      margin-bottom: 10px;
+      font-size: 18px;
+      color: var(--accent);
+      border-bottom: 2px solid #dfeeea;
+      padding-bottom: 6px;
+    }
+    .faq-item {
+      background: #fafdfc;
+      border: 1.5px solid #dbece8;
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+    }
+    .faq-q {
+      font-weight: 800;
+      margin-bottom: 5px;
+      color: var(--ink);
+    }
+    .faq-a, .faq-item li {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+    .faq-item ul {
+      margin: 6px 0 0;
+      padding-left: 18px;
+    }
+    .faq-item li { margin-bottom: 5px; }
+    .contact-box {
+      background: var(--soft);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-top: 14px;
+      color: var(--muted);
+    }
+    .privacy-note {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+    a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1.5px solid #dbece8;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="ko"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="back-nav">
+      <a href="/" data-lang="ko">&larr; 전체 게임 (Beom Games)</a>
+      <a href="/" data-lang="en">&larr; All Games (Beom Games)</a>
+    </nav>
+    <div class="card">
+      <div class="top-bar">
+        <div>
+          <h1 data-lang="ko">알까기 &middot; Alkkagi</h1>
+          <h1 data-lang="en">Alkkagi &middot; Go &amp; Janggi Flick</h1>
+          <p class="subtitle" data-lang="ko">바둑알 &middot; 장기알 오프라인 AI &amp; 2인 대전 고객 지원 페이지 (iOS &amp; Android · v1.0.0)</p>
+          <p class="subtitle" data-lang="en">App Support &amp; Frequently Asked Questions (iOS &amp; Android · v1.0.0)</p>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button id="btn-ko" class="lang-btn active" onclick="setLang('ko')">한국어</button>
+          <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+        </div>
+      </div>
+
+      <div data-lang="ko">
+        <p><strong>알까기 - 바둑알 &middot; 장기알 AI &amp; 2인 대전</strong>을 이용해 주셔서 감사합니다. 앱 사용 중 불편 사항, 버그 제보, 개선 의견이 있으시면 언제든지 아래 이메일로 문의해 주세요.</p>
+
+        <h2>자주 묻는 질문 (FAQ)</h2>
+        <div class="faq-item">
+          <div class="faq-q">Q. 인터넷 없이 비행기 모드에서도 플레이할 수 있나요?</div>
+          <p class="faq-a">네. 4단계 AI 대전(초보~전문가), 한 기기 2인 대전, 자유배치 에디터, 대전 기록 기능은 모두 100% 오프라인으로 동작하며 회원가입이나 로그인이 필요하지 않습니다.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. 바둑알 모드와 장기알 모드는 물리적으로 어떤 차이가 있나요?</div>
+          <p class="faq-a">바둑알은 모든 돌의 크기와 질량이 동일해 정밀한 각도·연쇄 타격이 핵심입니다. 장기알은 전통 기물 체계에 따라 <strong>궁(왕) &gt; 차&middot;포 &gt; 마&middot;상 &gt; 사&middot;졸(병)</strong> 순으로 크기와 질량이 다르게 적용되어 묵직한 몸싸움과 전략적 충돌을 즐길 수 있습니다. 장기알 모드에서는 <em>왕 장외 즉시 승리</em> 옵션도 설정할 수 있습니다.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. 자유배치 에디터는 모드별로 어떻게 동작하나요?</div>
+          <ul>
+            <li><strong>솔로 AI 대전:</strong> 하단 진영에 기물을 자유롭게 배치하면 상대 AI 진영에 자동으로 점대칭 배치됩니다.</li>
+            <li><strong>한 기기 2인 대전:</strong> 두 진영 각각의 기물을 원하는 대로 자유롭게 배치할 수 있습니다.</li>
+            <li><strong>같은 Wi-Fi 2인 대전:</strong> 방장과 참가자 모두 본인 진영만 비공개로 자유 배치한 뒤 준비 완료 시 두 배치가 합쳐져 대국이 시작됩니다.</li>
+            <li>장기 기물은 정식 기물 상한(궁 1, 차 2, 포 2, 마 2, 상 2, 사 2, 졸 5)을 따르며, 기물끼리 겹치지 않도록 자동 보정됩니다.</li>
+          </ul>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. 같은 Wi-Fi 2인 대전에서 주변 방이 보이지 않거나 연결이 안 돼요.</div>
+          <ul>
+            <li>두 기기가 같은 Wi-Fi 또는 한쪽 기기의 개인용 핫스팟에 연결되어 있는지 확인해 주세요. (iOS&middot;Android 기기 간 크로스 대전도 가능합니다.)</li>
+            <li>iOS 기기라면 <em>설정 &gt; 알까기 &gt; 로컬 네트워크</em> 권한이 허용되어 있는지 확인해 주세요.</li>
+            <li>자동 검색이 제한된 공유기 환경에서는 방장 화면에 표시된 <strong>직접 연결 IP 주소</strong>를 참가자 화면에 입력해 바로 접속할 수 있습니다.</li>
+          </ul>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. 타격 시 화면 흔들림이나 진동(햅틱)을 끌 수 있나요?</div>
+          <p class="faq-a">네. 홈 화면 우상단의 <strong>설정(톱니바퀴)</strong> 메뉴에서 효과음, 진동(햅틱), 화면 흔들림 효과를 각각 자유롭게 켜고 끌 수 있습니다.</p>
+        </div>
+
+        <h2>문의하기</h2>
+        <div class="contact-box">
+          <strong>지원 이메일:</strong> <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a><br />
+          <small>문의 시 기기 모델, OS(iOS/Android) 버전, 앱 버전(1.0.0)을 함께 적어 주시면 더 빠르게 확인해 드릴 수 있습니다.</small>
+        </div>
+
+        <h2>개인정보 처리방침 및 약관</h2>
+        <p class="privacy-note">대전 기록, 자유배치 및 앱 설정은 기기 내부에만 저장되며, 광고 제공 및 익명 이용 통계를 위해 Google AdMob과 Firebase Analytics가 사용됩니다. 자세한 내용은 <a href="/alkkagi/privacy_policy.html">개인정보 처리방침</a> 및 <a href="/alkkagi/terms.html">서비스 이용약관</a>에서 확인하실 수 있습니다.</p>
+
+        <div class="footer">
+          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <div class="footer-links">
+            <a href="/alkkagi/privacy_policy.html">개인정보 처리방침</a>
+            <a href="/alkkagi/terms.html">서비스 이용약관</a>
+          </div>
+        </div>
+      </div>
+
+      <div data-lang="en">
+        <p>Thank you for playing <strong>Alkkagi - Go &amp; Janggi Flick</strong>. If you encounter any issues, bugs, or have suggestions, please reach out via email below.</p>
+
+        <h2>Frequently Asked Questions (FAQ)</h2>
+        <div class="faq-item">
+          <div class="faq-q">Q. Can I play completely offline or in Airplane Mode?</div>
+          <p class="faq-a">Yes. All 4 AI difficulty tiers (Beginner to Expert), Local 2P Pass &amp; Play, the Custom Formation Editor, and Match History work 100% offline with no login or external server required.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. How do Go stones and Janggi pieces differ physically?</div>
+          <p class="faq-a">Go stones share uniform size and mass for crisp precision ricochets. Janggi pieces follow traditional piece tiers with distinct sizes and masses (<strong>King &gt; Chariot/Cannon &gt; Horse/Elephant &gt; Guard/Soldier</strong>), creating heavier knockback strategy and an optional <em>King-KO instant win</em> rule.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. How does the Custom Formation Editor work across modes?</div>
+          <ul>
+            <li><strong>Solo vs AI:</strong> Arrange your pieces freely on the bottom half and the AI opponent mirrors your layout automatically.</li>
+            <li><strong>Local 2P (Same Device):</strong> Place pieces freely on both sides of the board independently.</li>
+            <li><strong>Wi-Fi LAN 2P:</strong> Both Host and Guest arrange their own halves privately; once both confirm ready, the two custom formations merge to start the match.</li>
+            <li>Janggi layouts follow official piece caps (1 King, 2 Chariots, 2 Cannons, 2 Horses, 2 Elephants, 2 Guards, 5 Soldiers) and prevent piece overlap automatically.</li>
+          </ul>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. Wi-Fi 2P room is not appearing or fails to connect.</div>
+          <ul>
+            <li>Make sure both devices are connected to the same Wi-Fi network or one device's Personal Hotspot (works across iOS and Android devices).</li>
+            <li>On iOS, verify that <em>Settings &gt; Alkkagi &gt; Local Network</em> permission is enabled.</li>
+            <li>If UDP auto-discovery is blocked by your router, enter the Host's <strong>Direct IP Address</strong> manually on the Guest screen to connect directly.</li>
+          </ul>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. Can I disable screen shake or haptic vibration?</div>
+          <p class="faq-a">Yes. Open <strong>Settings</strong> from the top-right corner of the home screen to toggle sound effects, haptic feedback, and screen shake independently at any time.</p>
+        </div>
+
+        <h2>Contact</h2>
+        <div class="contact-box">
+          <strong>Support Email:</strong> <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a><br />
+          <small>Including your device model, OS (iOS/Android) version, and app version (1.0.0) helps us resolve issues faster.</small>
+        </div>
+
+        <h2>Privacy Policy &amp; Terms</h2>
+        <p class="privacy-note">Match records, custom layouts, and preferences are stored only on your device, and Google AdMob and Firebase Analytics are used for ads and anonymized usage analytics. For full details, please see our <a href="/alkkagi/privacy_policy.html">Privacy Policy</a> and <a href="/alkkagi/terms.html">Terms of Service</a>.</p>
+
+        <div class="footer">
+          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <div class="footer-links">
+            <a href="/alkkagi/privacy_policy.html">Privacy Policy</a>
+            <a href="/alkkagi/terms.html">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('en', lang === 'en');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    if (navigator.language && !navigator.language.toLowerCase().startsWith('ko')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>

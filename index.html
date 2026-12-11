@@ -27,6 +27,9 @@
       --janggi-accent: #1c523f;
       --janggi-soft: #e6ece7;
       --janggi-text: #133a2c;
+      --alkkagi-accent: #1d7a69;
+      --alkkagi-soft: #e4f5f1;
+      --alkkagi-text: #145e51;
     }
     * { box-sizing: border-box; }
     body {
@@ -153,6 +156,7 @@
     .tag-arrow { background: var(--arrow-soft); color: var(--arrow-text); }
     .tag-chess { background: var(--chess-soft); color: var(--chess-text); }
     .tag-janggi { background: var(--janggi-soft); color: var(--janggi-text); }
+    .tag-alkkagi { background: var(--alkkagi-soft); color: var(--alkkagi-text); }
     .app-card h2 {
       margin: 0 0 8px;
       font-size: 20px;
@@ -184,6 +188,7 @@
     .btn-arrow { background: var(--arrow-accent); color: #ffffff; }
     .btn-chess { background: var(--chess-accent); color: #ffffff; }
     .btn-janggi { background: var(--janggi-accent); color: #ffffff; }
+    .btn-alkkagi { background: var(--alkkagi-accent); color: #ffffff; }
     .btn-ghost {
       background: #f3f5f9;
       color: var(--text);
@@ -378,6 +383,32 @@
           <a class="btn btn-janggi" href="/janggi/support.html" data-lang="en">App Support (FAQ)</a>
           <a class="btn btn-ghost" href="/janggi/privacy_policy.html" data-lang="ko">개인정보 처리방침</a>
           <a class="btn btn-ghost" href="/janggi/privacy_policy.html" data-lang="en">Privacy Policy</a>
+        </div>
+      </section>
+
+      <section class="app-card">
+        <div>
+          <div class="card-meta">
+            <span class="app-tag tag-alkkagi">Board · Physics</span>
+            <div class="platform-badges" aria-label="Supported platforms: Android, iOS">
+              <span class="platform-badge android" title="Android" aria-label="Android">
+                <svg aria-hidden="true"><use href="#icon-android" /></svg>
+              </span>
+              <span class="platform-badge ios" title="iOS" aria-label="iOS">
+                <svg aria-hidden="true"><use href="#icon-ios" /></svg>
+              </span>
+            </div>
+          </div>
+          <h2 data-lang="ko">알까기 - 바둑알·장기알 AI &amp; 2인 대전</h2>
+          <h2 data-lang="en">Alkkagi - Go &amp; Janggi Flick</h2>
+          <p data-lang="ko">240Hz 물리 엔진 기반 바둑알·장기알 알까기. 4단계 오프라인 AI, 자유배치 에디터, 한 기기 2P 및 같은 Wi-Fi 근거리 2인 대전을 지원합니다.</p>
+          <p data-lang="en">240Hz physics flick board game with Go stones &amp; Janggi pieces. Features 4-tier offline AI, Custom Formation Editor, Local 2P, and Wi-Fi LAN 2P multiplayer.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-alkkagi" href="/alkkagi/support.html" data-lang="ko">고객 지원 (FAQ)</a>
+          <a class="btn btn-alkkagi" href="/alkkagi/support.html" data-lang="en">App Support (FAQ)</a>
+          <a class="btn btn-ghost" href="/alkkagi/privacy_policy.html" data-lang="ko">개인정보 처리방침</a>
+          <a class="btn btn-ghost" href="/alkkagi/privacy_policy.html" data-lang="en">Privacy Policy</a>
         </div>
       </section>
     </main>

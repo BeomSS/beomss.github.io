@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>알까기 (Alkkagi) — 개인정보 처리방침 | Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #edf6f4;
+      --card: #ffffff;
+      --border: #cde2dd;
+      --accent: #1d7a69;
+      --ink: #111e24;
+      --muted: #4b6166;
+      --soft: #e6f4f1;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Helvetica Neue", sans-serif;
+      background: linear-gradient(145deg, #eef7f5 0%, #e1efec 100%);
+      color: var(--ink);
+      line-height: 1.72;
+      padding: 28px 16px 64px;
+      min-height: 100vh;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .back-nav {
+      margin-bottom: 12px;
+      font-size: 13.5px;
+    }
+    .back-nav a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .back-nav a:hover { text-decoration: underline; }
+    .card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 26px;
+      box-shadow: 0 10px 26px rgba(17, 30, 36, 0.07);
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 25px;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+    .updated { font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--soft);
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 6px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+    .lang-btn.active { background: var(--ink); color: #ffffff; }
+    h2 {
+      margin-top: 24px;
+      margin-bottom: 8px;
+      font-size: 17px;
+      color: var(--accent);
+      border-bottom: 2px solid #dfeeea;
+      padding-bottom: 5px;
+    }
+    p, li { color: var(--muted); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1.5px solid #dbece8;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="ko"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="back-nav">
+      <a href="/" data-lang="ko">&larr; 전체 게임 (Beom Games)</a>
+      <a href="/" data-lang="en">&larr; All Games (Beom Games)</a>
+    </nav>
+    <div class="card">
+      <div class="top-bar">
+        <h1 data-lang="ko">개인정보 처리방침</h1>
+        <h1 data-lang="en">Privacy Policy</h1>
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button id="btn-ko" class="lang-btn active" onclick="setLang('ko')">한국어</button>
+          <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+        </div>
+      </div>
+
+      <div data-lang="ko">
+        <div class="updated">최종 시행일: 2026년 12월 11일 | 대상 플랫폼: iOS &amp; Android | 앱 이름: 알까기 (Alkkagi)</div>
+
+        <h2>1. 개인정보의 수집 및 보관</h2>
+        <p>본 앱(알까기)의 개발자는 사용자의 이름, 이메일, 전화번호 등 개인을 직접 식별할 수 있는 정보를 자체 서버에 수집하거나 저장하지 않습니다.</p>
+        <ul>
+          <li>회원가입, 로그인, 계정 연동 기능이 없습니다.</li>
+          <li>게임 설정(효과음, 햅틱, 화면 흔들림, 언어), 대국 룰, 사용자 자유배치 프리셋 및 대전 기록은 오직 사용자의 기기 내부(로컬 저장소)에만 보관됩니다.</li>
+        </ul>
+
+        <h2>2. 제3자 광고 SDK (Google AdMob) 및 광고 식별자</h2>
+        <p>본 앱은 무료 서비스 운영을 위해 제3자 광고 플랫폼인 <strong>Google AdMob</strong>을 사용합니다.</p>
+        <ul>
+          <li>Google AdMob은 광고 제공, 성과 측정 및 부정 클릭 방지를 위해 기기 광고 식별자(iOS IDFA, Android 광고 ID/AAID), 대략적인 위치(IP 기반), 앱/광고 상호작용 및 진단 데이터를 처리할 수 있습니다.</li>
+          <li><strong>iOS:</strong> 최초 실행 시 <strong>앱 추적 투명성(ATT)</strong> 권한을 요청합니다. 추적을 거부하더라도 알까기의 모든 게임 기능은 동일하게 이용할 수 있으며, 이 경우 비맞춤형 광고가 표시됩니다. 권한 설정은 <em>설정 &gt; 개인정보 보호 및 보안 &gt; 추적</em>에서 언제든지 변경할 수 있습니다.</li>
+          <li><strong>Android:</strong> 기기의 <em>설정 &gt; Google &gt; 광고</em> 메뉴에서 광고 ID를 재설정하거나 삭제할 수 있습니다.</li>
+          <li>Google의 데이터 처리 방식은 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 개인정보 처리방침</a>을 참고해 주세요.</li>
+        </ul>
+
+        <h2>3. 앱 이용 통계 (Firebase Analytics)</h2>
+        <p>본 앱은 게임 플레이 경험과 품질을 개선하기 위해 Google의 <strong>Firebase Analytics</strong>를 사용합니다.</p>
+        <ul>
+          <li>화면 이동, 선택된 게임 모드(바둑알/장기알, AI 난이도, 2인 대전), 자유배치 사용 여부 등 익명화된 이용 통계 및 앱 성능 정보가 수집될 수 있습니다.</li>
+          <li>수집된 통계 정보는 사용자의 이름이나 연락처 등 개인 신원과 연결되지 않으며, 오직 앱 기능 개선과 안정성 분석 목적으로만 사용됩니다.</li>
+        </ul>
+
+        <h2>4. 로컬 네트워크 권한 안내</h2>
+        <p>본 앱은 선택 기능인 <strong>같은 Wi-Fi 2인 대전</strong>을 제공하기 위해 로컬 네트워크(Wi-Fi 및 개인용 핫스팟) 접근 권한을 요청할 수 있습니다.</p>
+        <ul>
+          <li>이 권한은 같은 네트워크에 연결된 주변 방을 검색(UDP 브로드캐스트)하고 두 기기 간 대국 데이터(발사 벡터, 배치 동기화 등)를 직접 송수신(로컬 WebSocket)하는 용도로만 사용됩니다.</li>
+          <li>해당 대국 통신은 로컬 네트워크 내부에서만 이루어지며 외부 서버로 전송되지 않습니다.</li>
+        </ul>
+
+        <h2>5. 아동의 개인정보 보호</h2>
+        <p>본 앱은 개발자 자체적으로 만 13세(국내 기준 만 14세) 미만 아동의 개인정보를 수집하거나 저장하지 않습니다.</p>
+
+        <h2>6. 개인정보 처리방침의 변경</h2>
+        <p>본 방침의 내용이 변경되는 경우 앱 업데이트 또는 본 페이지를 통해 공지합니다.</p>
+
+        <h2>7. 문의처</h2>
+        <p>개인정보 처리방침에 관한 문의는 아래 이메일로 연락해 주세요.<br />
+        <strong>이메일:</strong> <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a></p>
+
+        <div class="footer">
+          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <div class="footer-links">
+            <a href="/alkkagi/support.html">고객 지원 페이지</a>
+            <a href="/alkkagi/terms.html">서비스 이용약관</a>
+          </div>
+        </div>
+      </div>
+
+      <div data-lang="en">
+        <div class="updated">Effective Date: December 11, 2026 | Platforms: iOS &amp; Android | App Name: Alkkagi</div>
+
+        <h2>1. Data Storage &amp; Direct Collection</h2>
+        <p>The developer of Alkkagi does <strong>not</strong> collect or store personally identifiable information (such as your name, email, or phone number) on any external server.</p>
+        <ul>
+          <li>No account creation or sign-in is required.</li>
+          <li>App settings (sound, haptics, screen shake, language), match rules, custom formation presets, and match history are stored solely on your local device.</li>
+        </ul>
+
+        <h2>2. Third-Party Advertising (Google AdMob) &amp; Advertising Identifiers</h2>
+        <p>Alkkagi uses <strong>Google AdMob</strong> to display banner ads and occasional session-limited interstitial ads so the app can remain free to play.</p>
+        <ul>
+          <li>Google AdMob may collect and process advertising identifiers (iOS IDFA when permitted, Android Advertising ID / AAID), coarse IP-based location, app/ad interaction data, and diagnostic information for ad delivery, analytics, and fraud prevention.</li>
+          <li><strong>iOS:</strong> On first launch, you will see Apple's <strong>App Tracking Transparency (ATT)</strong> prompt. If you choose not to allow tracking, you can still use every feature of Alkkagi with non-personalized ads. You can change this preference at any time in <em>Settings &gt; Privacy &amp; Security &gt; Tracking</em>.</li>
+          <li><strong>Android:</strong> You can reset or delete your Advertising ID at any time in Android <em>Settings &gt; Google &gt; Ads</em>.</li>
+          <li>For more details on how Google handles data, please review the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</li>
+        </ul>
+
+        <h2>3. App Analytics (Firebase Analytics)</h2>
+        <p>Alkkagi uses Google's <strong>Firebase Analytics</strong> to understand aggregate app usage and improve gameplay quality.</p>
+        <ul>
+          <li>Anonymized usage metrics such as screen views, selected game modes (Go/Janggi, AI tier, 2P mode), custom formation usage, and app performance diagnostics may be collected.</li>
+          <li>This data is not linked to your personal identity and is used strictly to improve game balance, features, and stability.</li>
+        </ul>
+
+        <h2>4. Local Network Permission</h2>
+        <p>Alkkagi requests optional Local Network access solely to support the <strong>Wi-Fi LAN 2P</strong> peer-to-peer multiplayer feature over the same Wi-Fi network or Personal Hotspot (via local UDP discovery and direct local WebSocket). Match data never leaves your local network.</p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>The developer does not knowingly collect personal information from children under 13 (or the applicable age in your jurisdiction).</p>
+
+        <h2>6. Changes to This Policy</h2>
+        <p>If this policy is updated, changes will be posted on this page and reflected in app updates.</p>
+
+        <h2>7. Contact</h2>
+        <p>If you have any questions regarding this Privacy Policy, please contact:<br />
+        <strong>Email:</strong> <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a></p>
+
+        <div class="footer">
+          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <div class="footer-links">
+            <a href="/alkkagi/support.html">Support Page</a>
+            <a href="/alkkagi/terms.html">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('en', lang === 'en');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    if (navigator.language && !navigator.language.toLowerCase().startsWith('ko')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
