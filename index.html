@@ -33,6 +33,9 @@
       --dropbeat-accent: #0f4c81;
       --dropbeat-soft: #e6f0fb;
       --dropbeat-text: #0c3d69;
+      --baduk-accent: #2c2620;
+      --baduk-soft: #ebe4d8;
+      --baduk-text: #1e1a16;
     }
     * { box-sizing: border-box; }
     body {
@@ -161,6 +164,7 @@
     .tag-janggi { background: var(--janggi-soft); color: var(--janggi-text); }
     .tag-alkkagi { background: var(--alkkagi-soft); color: var(--alkkagi-text); }
     .tag-dropbeat { background: var(--dropbeat-soft); color: var(--dropbeat-text); }
+    .tag-baduk { background: var(--baduk-soft); color: var(--baduk-text); }
     .app-card h2 {
       margin: 0 0 8px;
       font-size: 20px;
@@ -194,6 +198,7 @@
     .btn-janggi { background: var(--janggi-accent); color: #ffffff; }
     .btn-alkkagi { background: var(--alkkagi-accent); color: #ffffff; }
     .btn-dropbeat { background: var(--dropbeat-accent); color: #ffffff; }
+    .btn-baduk { background: var(--baduk-accent); color: #ffffff; }
     .btn-ghost {
       background: #f3f5f9;
       color: var(--text);
@@ -440,6 +445,32 @@
           <a class="btn btn-dropbeat" href="/dropbeat/support.html" data-lang="en">App Support (FAQ)</a>
           <a class="btn btn-ghost" href="/dropbeat/privacy_policy.html" data-lang="ko">개인정보 처리방침</a>
           <a class="btn btn-ghost" href="/dropbeat/privacy_policy.html" data-lang="en">Privacy Policy</a>
+        </div>
+      </section>
+
+      <section class="app-card">
+        <div>
+          <div class="card-meta">
+            <span class="app-tag tag-baduk">Board · Offline</span>
+            <div class="platform-badges" aria-label="Supported platforms: Android, iOS">
+              <span class="platform-badge android" title="Android" aria-label="Android">
+                <svg aria-hidden="true"><use href="#icon-android" /></svg>
+              </span>
+              <span class="platform-badge ios" title="iOS" aria-label="iOS">
+                <svg aria-hidden="true"><use href="#icon-ios" /></svg>
+              </span>
+            </div>
+          </div>
+          <h2 data-lang="ko">바둑 - 오프라인 AI 및 2인 대국</h2>
+          <h2 data-lang="en">Baduk (Go) - Offline AI &amp; 2P</h2>
+          <p data-lang="ko">9x9·13x13·19x19 바둑판, 4단계 오프라인 AI, 자동 중국식 계가, 복기 AI 훈수 및 같은 Wi-Fi/핫스팟 근거리 2인 대전을 지원하는 정통 바둑 앱입니다.</p>
+          <p data-lang="en">100% offline Baduk (Go) with 9x9, 13x13 &amp; 19x19 boards, 4 AI tiers, automatic Chinese Area Scoring, Replay Coach, and Wi-Fi/Hotspot Nearby 2P.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-baduk" href="/baduk/support.html" data-lang="ko">고객 지원 (FAQ)</a>
+          <a class="btn btn-baduk" href="/baduk/support.html" data-lang="en">App Support (FAQ)</a>
+          <a class="btn btn-ghost" href="/baduk/privacy_policy.html" data-lang="ko">개인정보 처리방침</a>
+          <a class="btn btn-ghost" href="/baduk/privacy_policy.html" data-lang="en">Privacy Policy</a>
         </div>
       </section>
     </main>
