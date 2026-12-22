@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>클래식 리버시 (Classic Reversi) — 고객 지원 | App Support</title>
+  <style>
+    :root {
+      --bg: #eef4f1;
+      --card: #ffffff;
+      --border: #d1e3da;
+      --accent: #176b4a;
+      --ink: #111827;
+      --muted: #4b5563;
+      --soft: #e6f4ee;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Helvetica Neue", sans-serif;
+      background: linear-gradient(145deg, #f5f7f6 0%, #e6f0ec 100%);
+      color: var(--ink);
+      line-height: 1.68;
+      padding: 28px 16px 64px;
+      min-height: 100vh;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .back-nav { margin-bottom: 12px; font-size: 13.5px; }
+    .back-nav a { text-decoration: none; color: var(--accent); font-weight: 700; }
+    .back-nav a:hover { text-decoration: underline; }
+    .card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 26px;
+      box-shadow: 0 10px 26px rgba(17, 24, 39, 0.06);
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    h1 { margin: 0 0 4px; font-size: 26px; color: var(--ink); letter-spacing: -0.02em; }
+    .subtitle { margin: 0; font-size: 14px; color: var(--muted); }
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--soft);
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 6px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+    .lang-btn.active { background: var(--accent); color: #ffffff; }
+    h2 {
+      margin-top: 26px;
+      margin-bottom: 10px;
+      font-size: 18px;
+      color: var(--accent);
+      border-bottom: 2px solid #dfeee7;
+      padding-bottom: 6px;
+    }
+    .faq-item {
+      background: #f9fbfa;
+      border: 1.5px solid #dfeee7;
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+    }
+    .faq-q { font-weight: 800; margin-bottom: 5px; color: var(--ink); }
+    .faq-a, .faq-item li { margin: 0; color: var(--muted); font-size: 14.5px; }
+    .faq-item ul { margin: 6px 0 0; padding-left: 18px; }
+    .faq-item li { margin-bottom: 5px; }
+    .contact-box {
+      background: var(--soft);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-top: 20px;
+    }
+    .contact-box a { color: var(--accent); font-weight: 800; text-decoration: none; }
+    .contact-box a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1.5px solid #dfeee7;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .footer-links { display: flex; gap: 14px; flex-wrap: wrap; }
+    .footer-links a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="ko"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="back-nav">
+      <a href="/" data-lang="ko">&larr; 전체 게임 (Beom Games)</a>
+      <a href="/" data-lang="en">&larr; All Games (Beom Games)</a>
+    </nav>
+
+    <div class="card">
+      <div class="top-bar">
+        <div>
+          <h1 data-lang="ko">클래식 리버시 — 고객 지원</h1>
+          <h1 data-lang="en">Classic Reversi — App Support</h1>
+          <p class="subtitle" data-lang="ko">자주 묻는 질문(FAQ) 및 문의 안내</p>
+          <p class="subtitle" data-lang="en">Frequently Asked Questions &amp; Support Contact</p>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button id="btn-ko" class="lang-btn active" onclick="setLang('ko')">한국어</button>
+          <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+        </div>
+      </div>
+
+      <div data-lang="ko">
+        <h2>자주 묻는 질문 (FAQ)</h2>
+        <div class="faq-item">
+          <div class="faq-q">Q. 인터넷 연결 없이도 플레이할 수 있나요?</div>
+          <p class="faq-a">네, AI 대전(초급~전문가 4단계), 로컬 2인 대전, 대전 기록 및 복기 기능은 인터넷 연결 없이 100% 오프라인으로 즐길 수 있습니다.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. 고급/전문가 AI에서는 뒤집힐 돌 미리보기가 안 보입니다.</div>
+          <p class="faq-a">착수 가능한 위치 마커는 모든 난이도에서 표시되지만, 고급·전문가 난이도에서는 전략적 수읽기의 재미를 위해 어떤 돌이 뒤집힐지 미리보기 하이라이트를 숨기도록 설계되어 있습니다. 초급·중급 AI와 2인 대전에서는 뒤집힐 돌 미리보기가 제공됩니다.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. 근거리 2인 대전(Wi-Fi / 핫스팟)이 검색되지 않아요.</div>
+          <ul>
+            <li>두 기기가 같은 Wi-Fi 또는 한쪽 기기의 개인용 핫스팟에 연결되어 있는지 확인해 주세요.</li>
+            <li>iOS 설정 &gt; 개인정보 보호 및 보안 &gt; 로컬 네트워크에서 리버시 앱 권한이 허용되어 있는지 확인해 주세요.</li>
+            <li>자동 검색이 지연되는 경우 방 열기 화면에 표시된 <strong>IP:포트</strong>를 직접 입력해 바로 연결할 수 있습니다.</li>
+          </ul>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. 대국 기록과 전적은 어디에 저장되나요?</div>
+          <p class="faq-a">모든 전적, 최근 대전 기록(AI 20판·2인 20판), 저장함 보관 기록은 기기 내부에만 저장되며 외부 서버로 전송되지 않습니다.</p>
+        </div>
+
+        <div class="contact-box">
+          <strong>추가 문의 및 버그 제보</strong><br />
+          이메일: <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a><br />
+          기기 모델, iOS 버전, 발생 상황을 함께 보내주시면 빠르게 확인해 답변드리겠습니다.
+        </div>
+      </div>
+
+      <div data-lang="en">
+        <h2>Frequently Asked Questions (FAQ)</h2>
+        <div class="faq-item">
+          <div class="faq-q">Q. Can I play completely offline?</div>
+          <p class="faq-a">Yes. All 4 AI difficulty tiers (Beginner to Expert), Local 2-Player mode, Match History, and Replay work 100% offline without an internet connection.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. Why is the flip preview hidden on Advanced and Expert AI?</div>
+          <p class="faq-a">Legal move markers are shown across all difficulties, while flip-preview highlights are intentionally hidden on Advanced and Expert AI to preserve strategic reading challenge. Beginner/Intermediate AI and 2-Player modes display flip previews.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. Nearby 2-Player rooms do not appear automatically.</div>
+          <ul>
+            <li>Ensure both devices are connected to the same Wi-Fi network or personal hotspot.</li>
+            <li>Check iOS Settings &gt; Privacy &amp; Security &gt; Local Network and verify access is enabled for Reversi.</li>
+            <li>If automatic discovery is slow, enter the Host's <strong>IP:Port</strong> directly on the Join tab.</li>
+          </ul>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. Where are my stats and match records stored?</div>
+          <p class="faq-a">All AI stats, recent matches (20 AI + 20 2P), and bookmarked replays are stored locally on your device only.</p>
+        </div>
+
+        <div class="contact-box">
+          <strong>Contact &amp; Bug Reports</strong><br />
+          Email: <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a><br />
+          Please include your device model, iOS version, and steps to reproduce any issue.
+        </div>
+      </div>
+
+      <footer class="footer">
+        <span>&copy; 2026 Beom. All rights reserved.</span>
+        <div class="footer-links">
+          <a href="/reversi/privacy_policy.html" data-lang="ko">개인정보 처리방침</a>
+          <a href="/reversi/privacy_policy.html" data-lang="en">Privacy Policy</a>
+          <a href="/" data-lang="ko">전체 게임</a>
+          <a href="/" data-lang="en">All Games</a>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('en', lang === 'en');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    if (navigator.language && !navigator.language.toLowerCase().startsWith('ko')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>

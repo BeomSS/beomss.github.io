@@ -36,6 +36,9 @@
       --baduk-accent: #2c2620;
       --baduk-soft: #ebe4d8;
       --baduk-text: #1e1a16;
+      --reversi-accent: #176b4a;
+      --reversi-soft: #e6f4ee;
+      --reversi-text: #0f4c34;
     }
     * { box-sizing: border-box; }
     body {
@@ -165,6 +168,7 @@
     .tag-alkkagi { background: var(--alkkagi-soft); color: var(--alkkagi-text); }
     .tag-dropbeat { background: var(--dropbeat-soft); color: var(--dropbeat-text); }
     .tag-baduk { background: var(--baduk-soft); color: var(--baduk-text); }
+    .tag-reversi { background: var(--reversi-soft); color: var(--reversi-text); }
     .app-card h2 {
       margin: 0 0 8px;
       font-size: 20px;
@@ -199,6 +203,7 @@
     .btn-alkkagi { background: var(--alkkagi-accent); color: #ffffff; }
     .btn-dropbeat { background: var(--dropbeat-accent); color: #ffffff; }
     .btn-baduk { background: var(--baduk-accent); color: #ffffff; }
+    .btn-reversi { background: var(--reversi-accent); color: #ffffff; }
     .btn-ghost {
       background: #f3f5f9;
       color: var(--text);
@@ -471,6 +476,29 @@
           <a class="btn btn-baduk" href="/baduk/support.html" data-lang="en">App Support (FAQ)</a>
           <a class="btn btn-ghost" href="/baduk/privacy_policy.html" data-lang="ko">개인정보 처리방침</a>
           <a class="btn btn-ghost" href="/baduk/privacy_policy.html" data-lang="en">Privacy Policy</a>
+        </div>
+      </section>
+
+      <section class="app-card">
+        <div>
+          <div class="card-meta">
+            <span class="app-tag tag-reversi">Board · Offline</span>
+            <div class="platform-badges" aria-label="Supported platforms: iOS">
+              <span class="platform-badge ios" title="iOS" aria-label="iOS">
+                <svg aria-hidden="true"><use href="#icon-ios" /></svg>
+              </span>
+            </div>
+          </div>
+          <h2 data-lang="ko">클래식 리버시 - AI 보드게임</h2>
+          <h2 data-lang="en">Classic Reversi - Board Game</h2>
+          <p data-lang="ko">4단계 오프라인 AI, 3D 연쇄 돌 뒤집기, 기보 복기·연습 분기 및 같은 Wi-Fi/핫스팟 근거리 2인 대전을 지원하는 클래식 8x8 리버시 보드게임입니다.</p>
+          <p data-lang="en">100% offline classic 8x8 Reversi with 4-tier AI, smooth 3D disc-flip animations, move replay &amp; practice branching, and local Wi-Fi/Hotspot Nearby 2P.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-reversi" href="/reversi/support.html" data-lang="ko">고객 지원 (FAQ)</a>
+          <a class="btn btn-reversi" href="/reversi/support.html" data-lang="en">App Support (FAQ)</a>
+          <a class="btn btn-ghost" href="/reversi/privacy_policy.html" data-lang="ko">개인정보 처리방침</a>
+          <a class="btn btn-ghost" href="/reversi/privacy_policy.html" data-lang="en">Privacy Policy</a>
         </div>
       </section>
     </main>
