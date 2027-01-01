@@ -221,7 +221,7 @@
         <p class="privacy-note">대국 기록과 설정은 기기 내부에만 저장되며, 무료 운영·품질 개선 및 안정성 향상을 위해 Google AdMob, Firebase Analytics 및 Firebase Crashlytics가 사용됩니다. 자세한 내용은 <a href="/janggi/privacy_policy.html">개인정보 처리방침</a>과 <a href="/janggi/terms.html">서비스 이용약관</a>에서 확인하실 수 있습니다.</p>
 
         <div class="footer">
-          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <span>&copy; <span class="copyright-year">2027</span> Beom. All rights reserved.</span>
           <div class="footer-links">
             <a href="/janggi/privacy_policy.html">개인정보 처리방침</a>
             <a href="/janggi/terms.html">서비스 이용약관</a>
@@ -276,7 +276,7 @@
         <p class="privacy-note">Match records and preferences are stored locally on your device. Google AdMob, Firebase Analytics, and Firebase Crashlytics are used to keep the app free, improve usability, and maintain stability. See our <a href="/janggi/privacy_policy.html">Privacy Policy</a> and <a href="/janggi/terms.html">Terms of Service</a> for full details.</p>
 
         <div class="footer">
-          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <span>&copy; <span class="copyright-year">2027</span> Beom. All rights reserved.</span>
           <div class="footer-links">
             <a href="/janggi/privacy_policy.html">Privacy Policy</a>
             <a href="/janggi/terms.html">Terms of Service</a>
@@ -296,6 +296,10 @@
     if (navigator.language && !navigator.language.toLowerCase().startsWith('ko')) {
       setLang('en');
     }
+    var currentYear = new Date().getFullYear();
+    document.querySelectorAll('.copyright-year').forEach(function (el) {
+      el.textContent = currentYear;
+    });
   </script>
 </body>
 </html>

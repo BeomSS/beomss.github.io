@@ -514,7 +514,7 @@
     </section>
 
     <footer class="footer">
-      &copy; 2026 Beom. All rights reserved.
+      &copy; <span class="copyright-year">2027</span> Beom. All rights reserved.
     </footer>
   </div>
 
@@ -528,6 +528,10 @@
     if (navigator.language && !navigator.language.toLowerCase().startsWith('ko')) {
       setLang('en');
     }
+    var currentYear = new Date().getFullYear();
+    document.querySelectorAll('.copyright-year').forEach(function (el) {
+      el.textContent = currentYear;
+    });
   </script>
 </body>
 </html>

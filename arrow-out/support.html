@@ -190,7 +190,7 @@
         </div>
 
         <div class="footer">
-          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <span>&copy; <span class="copyright-year">2027</span> Beom. All rights reserved.</span>
           <a href="/arrow-out/privacy_policy.html">개인정보 처리방침 보기</a>
         </div>
       </div>
@@ -228,7 +228,7 @@
         </div>
 
         <div class="footer">
-          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <span>&copy; <span class="copyright-year">2027</span> Beom. All rights reserved.</span>
           <a href="/arrow-out/privacy_policy.html">View Privacy Policy</a>
         </div>
       </div>
@@ -245,6 +245,10 @@
     if (navigator.language && !navigator.language.toLowerCase().startsWith('ko')) {
       setLang('en');
     }
+    var currentYear = new Date().getFullYear();
+    document.querySelectorAll('.copyright-year').forEach(function (el) {
+      el.textContent = currentYear;
+    });
   </script>
 </body>
 </html>

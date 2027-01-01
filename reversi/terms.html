@@ -133,7 +133,7 @@
       </div>
 
       <footer class="footer">
-        <span>&copy; 2026 Beom. All rights reserved.</span>
+        <span>&copy; <span class="copyright-year">2027</span> Beom. All rights reserved.</span>
         <div class="footer-links">
           <a href="/reversi/support.html" data-lang="ko">고객 지원</a>
           <a href="/reversi/support.html" data-lang="en">Support</a>
@@ -154,6 +154,10 @@
     if (navigator.language && !navigator.language.toLowerCase().startsWith('ko')) {
       setLang('en');
     }
+    var currentYear = new Date().getFullYear();
+    document.querySelectorAll('.copyright-year').forEach(function (el) {
+      el.textContent = currentYear;
+    });
   </script>
 </body>
 </html>

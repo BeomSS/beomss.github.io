@@ -220,7 +220,7 @@
         <p class="privacy-note">대국 기록과 설정은 기기 내부에만 저장되며, 광고 제공, 익명 이용 통계 및 안정성 진단을 위해 Google AdMob과 Firebase(Analytics, Crashlytics)가 사용됩니다. 자세한 내용은 <a href="/baduk/privacy_policy.html">개인정보 처리방침</a> 및 <a href="/baduk/terms.html">서비스 이용약관</a>에서 확인하실 수 있습니다.</p>
 
         <div class="footer">
-          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <span>&copy; <span class="copyright-year">2027</span> Beom. All rights reserved.</span>
           <div class="footer-links">
             <a href="/baduk/privacy_policy.html">개인정보 처리방침</a>
             <a href="/baduk/terms.html">서비스 이용약관</a>
@@ -275,7 +275,7 @@
         <p class="privacy-note">Match records and preferences are stored only on your device, and Google AdMob and Firebase (Analytics, Crashlytics) are used for ads, anonymized usage statistics, and crash diagnostics. For full details, please see our <a href="/baduk/privacy_policy.html">Privacy Policy</a> and <a href="/baduk/terms.html">Terms of Service</a>.</p>
 
         <div class="footer">
-          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <span>&copy; <span class="copyright-year">2027</span> Beom. All rights reserved.</span>
           <div class="footer-links">
             <a href="/baduk/privacy_policy.html">Privacy Policy</a>
             <a href="/baduk/terms.html">Terms of Service</a>
@@ -295,6 +295,10 @@
     if (navigator.language && !navigator.language.toLowerCase().startsWith('ko')) {
       setLang('en');
     }
+    var currentYear = new Date().getFullYear();
+    document.querySelectorAll('.copyright-year').forEach(function (el) {
+      el.textContent = currentYear;
+    });
   </script>
 </body>
 </html>

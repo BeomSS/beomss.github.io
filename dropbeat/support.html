@@ -168,7 +168,7 @@
         </div>
 
         <div class="footer">
-          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <span>&copy; <span class="copyright-year">2027</span> Beom. All rights reserved.</span>
           <div class="footer-links">
             <a href="/dropbeat/privacy_policy.html">개인정보 처리방침</a>
             <a href="/dropbeat/terms.html">서비스 이용약관</a>
@@ -215,7 +215,7 @@
         </div>
 
         <div class="footer">
-          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <span>&copy; <span class="copyright-year">2027</span> Beom. All rights reserved.</span>
           <div class="footer-links">
             <a href="/dropbeat/privacy_policy.html">Privacy Policy</a>
             <a href="/dropbeat/terms.html">Terms of Service</a>
@@ -236,6 +236,10 @@
     if (navigator.language && !navigator.language.toLowerCase().startsWith('ko')) {
       setLang('en');
     }
+    var currentYear = new Date().getFullYear();
+    document.querySelectorAll('.copyright-year').forEach(function (el) {
+      el.textContent = currentYear;
+    });
   </script>
 </body>
 </html>

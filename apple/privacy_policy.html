@@ -154,7 +154,7 @@
         <strong>이메일:</strong> <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a></p>
 
         <div class="footer">
-          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <span>&copy; <span class="copyright-year">2027</span> Beom. All rights reserved.</span>
           <a href="/apple/support.html">고객 지원 페이지</a>
         </div>
       </div>
@@ -199,7 +199,7 @@
         <strong>Email:</strong> <a href="mailto:rlarudqja105@gmail.com">rlarudqja105@gmail.com</a></p>
 
         <div class="footer">
-          <span>&copy; 2026 Beom. All rights reserved.</span>
+          <span>&copy; <span class="copyright-year">2027</span> Beom. All rights reserved.</span>
           <a href="/apple/support.html">Support Page</a>
         </div>
       </div>
@@ -216,6 +216,10 @@
     if (navigator.language && !navigator.language.toLowerCase().startsWith('ko')) {
       setLang('en');
     }
+    var currentYear = new Date().getFullYear();
+    document.querySelectorAll('.copyright-year').forEach(function (el) {
+      el.textContent = currentYear;
+    });
   </script>
 </body>
 </html>
